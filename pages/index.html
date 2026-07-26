@@ -1,0 +1,1358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style/style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.slim.js" integrity="sha256-UgvvN8vBkgO0luPSUl2s8TIlOSYRoGFAX4jlCIm9Adc=" crossorigin="anonymous"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.4/tiny-slider.css">
+</head>
+<body >
+
+    
+
+    <div id="scrollsmoother-container">
+
+        
+
+        <div class="booking-initial">
+
+        </div>
+        
+        <nav class="site-nav">
+            <div class="container">
+                <div class="sm"></div>
+                <div class="xl">
+                    <div class="left">
+
+                    </div>
+                    <div class="right">
+                        <div class="links"></div>
+                        <div class="site-nav-hero">
+                            <div class="site-nav--cta">
+                                <a href="#" class="cta">Booking</a>
+                            </div>
+
+                            <div id="menuToggle">
+                                <!--
+                                A fake / hidden checkbox is used as click reciever,
+                                so you can use the :checked selector on it.
+                                -->
+                                <!-- <input type="checkbox" id="menuCheckbox" /> -->
+                                
+                                <!--
+                                Some spans to act as a hamburger.
+                                
+                                They are acting like a real hamburger,
+                                not that McDonalds stuff.
+                                -->
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                
+                                <!--
+                                Too bad the menu has to be inside of the button
+                                but hey, it's pure CSS magic.
+                                -->
+                                <ul id="menu">
+                                <!-- 
+                                We can use a label here to close upon click (when doing same page navigation), this
+                                does require a slight bit of JS.
+                                -->
+                                <li>
+                                    <a href="#">
+                                    <label for="menuCheckbox" onclick="this.parentNode.click();">Home</label>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#about">
+                                    <label for="menuCheckbox" onclick="this.parentNode.click();">About</label>
+                                    </a>
+                                </li>
+                                
+                                <!-- These just close the menu -->
+                                <li><label for="menuCheckbox"><a>Info</a></label></li>
+                                <li><label for="menuCheckbox"><a>Contact</a></label></li>
+                                
+                                <!-- Or just use regular URLs -->
+                                <li>
+                                    <a href="https://erikterwan.com/" target="_blank">Show me more</a>
+                                </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </nav>
+        
+        <main class="site-main">
+            <div class="container">
+                <div class="photogallery">
+                    <img src="../img/gallery/1.jpg" alt="gallery 1" class="photogallery-ele  active" id="photogallery-1">
+                    <img src="../img/gallery/2.jpg" alt="gallery 1" class="photogallery-ele " id="photogallery-2">
+                    <img src="../img/gallery/3.jpg" alt="gallery 1" class="photogallery-ele " id="photogallery-3">
+                </div>
+                <div class="content">
+                    <h2>WELCOME TO</h2>
+                    <img src="../img/oasisimg/1.png" alt="lande">
+                    <h1>BALI RETREAT CENTER</h1>
+
+                    <div class="item">
+                        <div class="line"></div>
+                        <p>BY WHERE NEXT</p>
+                        <div class="line"></div>
+                    </div>
+
+                    <div class="btn-container">
+                        <button>LEARN MORE</button>
+                        <button>INQUIRE</button>
+                    </div>
+                </div>
+                <!-- <div class="gallerycaption">
+                    <div class="gallerycaption_ele" id="gallery_opt_1">
+                        <div class="gallerycaption_sele">
+                            <div class="gallerycaption_sele-ele">
+                                <div class="gallerycaption_sele-ele-inner active" id="gallerycaption_sele-ele-inner-1" >
+                                
+                                </div>   
+                            </div>
+                            <div class="gallerycaption_sele-ele">
+                                <div class="gallerycaption_sele-ele-inner" id="gallerycaption_sele-ele-inner-2" >
+                                
+                                </div>   
+                            </div>
+                            <div class="gallerycaption_sele-ele">
+                                <div class="gallerycaption_sele-ele-inner" id="gallerycaption_sele-ele-inner-3" >
+                                
+                                </div>   
+                            </div>
+                        </div>
+                        <div class="text-area">
+                            <h2>Private Retreat Venue in Bali, Designed for Retreat Hosts</h2>
+                            <h1>Host your fitness, yoga, or ellness retreat at a fully private venue in Canggu, with on-site gym, yoga shala, and full-service support.</h1>
+                        </div>
+                        <div class="button-area">
+                            <a href="#" class="cta cta-main">Inquire Now</a>
+                            <a href="#" class="cta cta-main">View Venue Details</a>
+                        </div>
+                    </div>
+                </div> -->
+                <div class="ws-logo">
+                    <img src="../img/whatsapp-icon.png" alt="whatsapp-icon" class="ws-icon">
+                </div>
+            </div>
+        </main>
+        
+        <section class="experienceremember">
+            <div class="container">
+                <p class="b">More Than a Venue</p>
+                <h2>It’s the Experience Your Guests Will Remember</h2>
+                <p>From morning workouts and yoga sessions to shared meals and recovery experiences, Oasis is
+                designed to bring people together in a meaningful way.</p>
+                <p>Create a retreat that combines movement, relaxation, connection, and premium hospitality in
+                one private setting.
+                </p>
+            </div>
+        </section>
+
+        <section class="whyus">
+            <div class="container">
+                <h2>Why choose Oasis?</h2>
+
+
+                <div class="why-container">
+                    <div class="why-element">
+                        <img src="../img/why/location-pin-alt-svgrepo-com.svg" alt="">
+                        <h3>Private, Full Venue Rental </h3>
+                        <p>Enjoy complete privacy with exclusive access to the entire property for your group.</p>
+                    </div>
+                    <div class="why-element">
+                        <img src="../img/why/gym-svgrepo-com.svg" alt="">
+                        <h3>On-Site Gym </h3>
+                        <p>A fully equipped private gym, a rare feature among retreat venues in Bali</p>
+                    </div>
+                    <div class="why-element">
+                        <img src="../img/why/bamboo-1-svgrepo-com.svg" alt="">
+                        <h3>
+                            Bamboo Yoga Shala
+                        </h3>
+                        <p>An elevated space overlooking lush rice fields, designed for movement and connection.</p>
+                    </div>
+                    <div class="why-element">
+                        <img src="../img/why/eco-ecology-island-svgrepo-com.svg" alt="">
+                        <h3>
+                            Designed for Retreat Hosts
+                        </h3>
+                        <p>Every detail of Oasis is built to support retreat leaders and create a seamless experience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="review">
+            <div class="container">
+                <div class="left">
+                    <div class="left-container">
+                        <h2>A Venue Built for Retreats, Not Repurposed for Them </h2>
+                        <p>Trusted by 100+ retreat hposts since 2021</p>
+                    </div>
+                </div>
+
+
+
+                <div class="right">
+                    <div class="review__container">
+                        <div class="review__element" id="review__element1">
+                            <div class="review__stars">
+
+                            </div>
+                            <div class="review__text">
+                                <p>This retreat was exactly what I needed to unplug and recharge. From the moment I arrived, the peaceful atmosphere and beautiful surroundings made it easy to slow down and breathe.</p>
+                            </div>
+                            <div class="review__footer">
+                                <div class="review__photo">
+                                    <img src="../img/ai-generated-portrait-of-a-young-man-no-facial-expression-facing-the-camera-isolated-white-background-ai-generative-photo.jpg" alt="">
+                                </div>
+                                <div class="review__byline-cont">
+                                    <p class="review__byline"><strong>Cherish L</strong></p>
+                                    <p class="review__site">Singapore</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review__element" id="review__element1" style="transition-delay: .2s;">
+                            <div class="review__stars">
+
+                            </div>
+                            <div class="review__text">
+                                <p>This retreat was exactly what I needed to unplug and recharge. From the moment I arrived, the peaceful atmosphere and beautiful surroundings made it easy to slow down and breathe.</p>
+                            </div>
+                            <div class="review__footer">
+                                <div class="review__photo">
+                                    <img src="../img/ai-generated-portrait-of-a-young-man-no-facial-expression-facing-the-camera-isolated-white-background-ai-generative-photo.jpg" alt="">
+                                </div>
+                                <div class="review__byline-cont">
+                                    <p class="review__byline"><strong>Cherish L</strong></p>
+                                    <p class="review__site">Singapore</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review__container">
+                        <div class="review__element" id="review__element1" style="transition-delay: .3s;">
+                            <div class="review__stars">
+
+                            </div>
+                            <div class="review__text">
+                                <p>This retreat was exactly what I needed to unplug and recharge. From the moment I arrived, the peaceful atmosphere and beautiful surroundings made it easy to slow down and breathe.</p>
+                            </div>
+                            <div class="review__footer">
+                                <div class="review__photo">
+                                    <img src="../img/ai-generated-portrait-of-a-young-man-no-facial-expression-facing-the-camera-isolated-white-background-ai-generative-photo.jpg" alt="">
+                                </div>
+                                <div class="review__byline-cont">
+                                    <p class="review__byline"><strong>Cherish L</strong></p>
+                                    <p class="review__site">Singapore</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review__element" id="review__element1">
+                            <div class="review__stars">
+
+                            </div>
+                            <div class="review__text">
+                                <p>This retreat was exactly what I needed to unplug and recharge. From the moment I arrived, the peaceful atmosphere and beautiful surroundings made it easy to slow down and breathe.</p>
+                            </div>
+                            <div class="review__footer">
+                                <div class="review__photo">
+                                    <img src="../img/ai-generated-portrait-of-a-young-man-no-facial-expression-facing-the-camera-isolated-white-background-ai-generative-photo.jpg" alt="">
+                                </div>
+                                <div class="review__byline-cont">
+                                    <p class="review__byline"><strong>Cherish L</strong></p>
+                                    <p class="review__site">Singapore</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="private">
+            
+                <h2>Private 14-Room Venue
+in The Heart of Canggu</h2>
+
+                
+            <div class="fullwpic" id="fullwpic1">
+
+            </div>
+            <p>A fully staffed private venue offering exclusive use, with a rare breadth of in-house amenities designed to support every
+aspect of your stay. From a dedicated yoga shala and full fitness centre for strength training and HYROX-style workouts, to
+a private cinema and pool, each space is thoughtfully integrated to create a seamless, all-in-one experience for multi-night
+stays and privately hosted gatherings.
+</p>
+        </div>
+
+        <section class="services">
+            <div class="container">
+                <h2>Ideal For</h2>
+
+                <p>Designed for Retreat Hosts Who Want to Create Something Exceptional</p>
+
+
+                <div class="services-area">
+                    <div class="services-element">
+                        <div class="services-photo">
+
+                        </div>
+                        <h3>Fitness Retreats</h3>
+                        <a href="#">Explore More</a>
+                    </div>
+                    <div class="services-element">
+                        <div class="services-photo">
+
+                        </div>
+                        <h3>Fitness Retreats</h3>
+                        <a href="#">Explore More</a>
+                    </div>
+                    <div class="services-element">
+                        <div class="services-photo">
+
+                        </div>
+                        <h3>Fitness Retreats</h3>
+                        <a href="#">Explore More</a>
+                    </div>
+                    <div class="services-element">
+                        <div class="services-photo">
+
+                        </div>
+                        <h3>Fitness Retreats</h3>
+                        <a href="#">Explore More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services2">
+            <div class="container">
+                <div class="left">
+                    <div>
+                        <h2>Designed for Retreat Hosts Who Want to Create Something Exceptional</h2>
+                    </div>
+                    <p>Whether it’s your first retreat or your tenth, Oasis provides the space and support to deliver an
+    unforgettable experience.</p>
+                    <p>Oasis is ideal for:</p>
+
+                    <ul>
+                        <li class="gallery" id="gallery-fitness">
+                            <span>Fitness Retreats</span>
+                            <svg width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                        </li>
+                        <li class="gallery" id="gallery-yoga">
+                            <span>Yoga Retreats</span>
+                            <svg width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                        </li>
+                        <li class="gallery" id="gallery-wellness">
+                            <span>Wellness / self-love retreats</span>
+                            <svg width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                        </li>
+                        <li class="gallery" id="gallery-business">
+                            <span>Business / mastermind retreats</span>
+                            <svg width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                        </li>
+                    </ul>
+
+                    <!-- <p>Whether it’s your first retreat or your tenth, Oasis provides the space and support to deliver an
+    unforgettable experience.</p> -->
+                </div>
+                <div class="right">
+                    <img src="../img/gallery/1.jpg" class="gallery-img active" id="gallery-fitness" alt="fitness">
+                    <img src="../img/gallery/2.jpg" class="gallery-img" id="gallery-yoga" alt="fitness">
+                    <img src="../img/gallery/3.jpg" class="gallery-img" id="gallery-wellness" alt="fitness">
+                    <img src="../img/experience/1.webp" class="gallery-img" id="gallery-business" alt="fitness">
+                    <!-- <div class="ele">
+                        Fitness Retreats
+                    </div>
+                    <div class="ele">
+                        Fitness Retreats
+                    </div>
+                    <div class="ele">
+                        Fitness Retreats
+                    </div>
+                    <div class="ele">
+                        Fitness Retreats
+                    </div> -->
+                    
+
+                </div>
+            </div>
+        </section>
+
+
+        
+
+
+
+        <section class="faq">
+            <div class="container">
+                <h2>FAQ</h2>
+                <div class="faq__container">
+
+                    <div class="faq__element">
+                        <div class="faq__element__header">
+                            <h4>Do we rent the entire venue?</h4>
+                            <div class="faq__element__status">
+                                <img src="../img/accordion-closed.svg" class="closed active" alt="closed">
+                                <img src="../img/accordion-open.svg" class="open" alt="open">
+                            </div>
+                        </div>
+                        <div class="faq__element__content">
+                            <div class="faq__element__content__inner">
+                                <p>Yes, Oasis is exclusively yours for the duration of your retreat.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq__element">
+                        <div class="faq__element__header">
+                            <h4>What is the minimum stay?</h4>
+                            <div class="faq__element__status">
+                                <img src="../img/accordion-closed.svg" class="closed active" alt="closed">
+                                <img src="../img/accordion-open.svg" class="open" alt="open">
+                            </div>
+                        </div>
+                        <div class="faq__element__content">
+                            <div class="faq__element__content__inner">
+                                <p>Our standar booking is 6 nights, typically Monday to Sunday</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq__element">
+                        <div class="faq__element__header">
+                            <h4>What is included in the rental?</h4>
+                            <div class="faq__element__status">
+                                <img src="../img/accordion-closed.svg" class="closed active" alt="closed">
+                                <img src="../img/accordion-open.svg" class="open" alt="open">
+                            </div>
+                        </div>
+                        <div class="faq__element__content">
+                            <div class="faq__element__content__inner">
+                                <p>Most retreat are booked 6-12 months in advance.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq__element">
+                        <div class="faq__element__header">
+                            <h4>How far in advaance should we book?</h4>
+                            <div class="faq__element__status">
+                                <img src="../img/accordion-closed.svg" class="closed active" alt="closed">
+                                <img src="../img/accordion-open.svg" class="open" alt="open">
+                            </div>
+                        </div>
+                        <div class="faq__element__content">
+                            <div class="faq__element__content__inner">
+                                <p>Most retreat are booked 6-12 months in advance.</p>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    
+                </div>
+            </div>
+        </section>
+
+
+        <section class="amenities">
+            <div class="container">
+
+                <div class="amenity__container">
+                    <div class="amenity__column amenity__column_1">
+                        <div class="amenity__element amenity__section__title">
+                            <div class="amenity__circle"></div>
+                            <div class="amenity__content">
+                                <h2>Venue <br> Amenitites</h2>
+                            </div>
+                        </div>
+                        <div class="amenity__element amenity__element-picture">
+                        </div>
+                    </div>
+                    <div class="amenity__column amenity__column_2">
+                        <div class="amenity__element amenity__element-picture">
+                        </div>
+                        <div class="amenity__element amenity__text">
+                            <h3>High <br>Performance <br>Training Facilities</h3>
+                            <p>Strength, conditioning,
+                            and endurance equipment
+                            for high-intensity group
+                            training.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="amenity__column amenity__column_3">
+                        <div class="amenity__element amenity__text">
+                            <h3>Open-Air Yoga Shala</h3>
+                            <p>Fully equipped with yoga
+                                props and a Bluetooth
+                                sound system for
+                                independently led sessions.
+                            </p>
+                        </div>
+                        <div class="amenity__element amenity__element-picture">
+                        </div>
+                        
+                    </div>
+                    <div class="amenity__column amenity__column_4">
+                        <div class="amenity__element amenity__text_2">
+                            
+                            <p>Heat and cold therapy
+                                facilities designed to support
+                                relaxation, recovery, and
+                                post-activity reset.
+
+                            </p>
+                            <h3>Sauna &<br>Ice Bath</h3>
+                        </div>
+                        <div class="amenity__element amenity__element-picture">
+                        </div>
+                        
+                    </div>
+                </div>
+
+                <div class="amenities__container">
+                    <div class="amenities_duple amenities__odd_header">
+                        
+                        <div class="amenities__element amenities__element__section_title">
+                            
+                            <div class="amenities__circle"></div>
+                            <div class="amenities__content ">
+                                
+                                <h2>Venue <br>Amenities</h2>asd
+                            </div>
+                        </div>
+                        <div class="amenities__element amenities__element--photo"></div>
+                        
+                    </div>
+
+                    <div class="amenities_duple">
+                        <div class="amenities__element amenities__element--photo"></div>
+                        <div class="amenities__element">
+                            <div class="amenities__content">
+                                
+                                <h3>High PErformance Training Facilities</h3>
+                                <p>Strentgh, conditining, endurance equipmenet for high-intensity group training.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="amenities_duple">
+                        <div class="amenities__element amenities__element--photo"></div>
+                        <div class="amenities__element">
+                            <div class="amenities__content">
+                                
+                                <h3>High PErformance Training Facilities</h3>
+                                <p>Strentgh, conditining, endurance equipmenet for high-intensity group training.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+
+                    
+                </div>
+            </div>
+        </section>
+
+
+        <section class="room">
+            <div class="container">
+                <div class="room__element room__element--bungalow room__element_n" >
+                    <div class="left left1 no-pad">
+                        <div class="picture-area picture-area1"></div>
+                    </div>
+                    <div class="right text-side">
+                        <h2>Bungalows</h2>
+
+                        <img class="room-picture" src="../img/room/bungalow-plane.png" alt="bungalow" class="plan">
+                        <div class="small-carousel" id="small-carousel-bungalow">
+                            <div class="small-carousel-container small-carousel-container-1">
+                                <div class="small-carousel-element">
+                                    <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan">
+                                </div>
+                                <div class="small-carousel-element">
+                                    <img src="../img/room/OASIS_175_BUNGALOW 2.jpg" alt="">
+                                </div>
+                            </div>
+                            <div class="small-carousel">
+                                <div class="small-carousel-controls">
+                                    <svg class="small-carousel-controls-left small-carousel-controls-left-bungalow" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                    <svg class="small-carousel-controls-right  small-carousel-controls-right-bungalow" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="text">
+                            <h3>Spacious Private Sanctuary</h3>
+                            <p>1 King Bed | ! En-suite Shower & Bath</p>
+                            <p>Tub | 1 Desk | 1 Mini-Fridge | Outdoor</p>
+                            <p>Net & Pool Deck</p>
+                        </div>
+
+
+                        <p class="foot">SUITE COUNT: 4</p>
+                    </div>
+                </div>
+
+                <div class="room__element room__element--premiere-king" >
+                    <div class="left text-side">
+                        <h2>Bungalows</h2>
+
+                        <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan">
+
+                        <div class="text">
+                            <h3>Spacious Private Sanctuary</h3>
+                            <p>1 King Bed | ! En-suite Shower & Bath</p>
+                            <p>Tub | 1 Desk | 1 Mini-Fridge | Outdoor</p>
+                            <p>Net & Pool Deck</p>
+                        </div>
+
+
+                        <p class="foot">SUITE COUNT: 1</p>      
+                    </div>
+                    <div class="right no-pad">
+                        <div class="picture-area"></div>
+                    </div>
+                </div>
+
+                <div class="room__element room__element--king" >
+                    <div class="left no-pad">
+                        <div class="picture-area"></div>
+                    </div>
+                    <div class="right text-side">
+                        <h2>King Suite</h2>
+
+                        <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan">
+
+                        <div class="text">
+                            <h3>Simple, Refined Comfort</h3>
+                            <p>1 King Bed | ! En-suite Shower | 1 Desk</p>
+                            <p>| 1 Mini-Fridge | Pool-side Terrace /</p>
+                            <p>Pool-View Balcony</p>
+                        </div>
+
+
+                        <p class="foot">SUITE COUNT: 5</p>
+                    </div>
+                </div>
+
+                <div class="room__element room__element--shared-suite" >
+                    <div class="left text-side">
+                        <h2>Shared Suite</h2>
+
+                        <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan">
+
+                        <div class="text">
+                            <h3>Share & Connect</h3>
+                            <p>2 Single Beds | 1 En-suite Shower | 1</p>
+                            <p>Desk | 1 Mini-Fridge | Pool-side Terrace</p>
+                            <p>/ Pool-View Balcony</p>
+                        </div>
+
+
+                        <p class="foot">SUITE COUNT: 3</p>      
+                    </div>
+                    <div class="right no-pad">
+                        <div class="picture-area"></div>
+                    </div>
+                </div>
+
+                <div class="room__element room__element--quad-suite" >
+                    <div class="left no-pad">
+                        <div class="picture-area"></div>
+                    </div>
+                    <div class="right text-side">
+                        <h2>Quad Suite</h2>
+
+                        <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan">
+
+                        <div class="text">
+                            <h3>Desgined for Group Sharing</h3>
+                            <p>4 Single Beds | 1 En-suite Shower | 1</p>
+                            <p>Desk | 1 Mini-Fridge | Pool-View</p>
+                            <p>Balcony</p>
+                        </div>
+
+
+                        <p class="foot">SUITE COUNT: 1</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="experience">
+            <div class="container">
+                <h2>Experiences</h2>
+                <div class="experience__container">
+                    <div class="experience__element">
+                        <div class="experience__photo experience__photo_1">
+
+                        </div>
+
+                        <div class="experience__content">
+                            <h3>Essence of Ubud</h3>
+                            <p>Discover the essence of Ubud through a
+                            curated mix of cultural, nature, and
+                            adventure experiences. From private car
+                            charters and iconic sites like the Monkey
+                            Forest, to rice terrace swings... <a href="#">READ MORE</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="experience__element">
+                        <div class="experience__photo experience__photo_2">
+
+                        </div>
+
+                        <div class="experience__content">
+                            <a href="#"><h3>Untouched North Bali</h3></a>
+                            <p>Escape to the quieter, untouched side of Bali,
+                                where dramatic landscapes and natural
+                                beauty take center stage. From scenic drives
+                                and remote waterfalls to guided jungle treks...
+                                <a href="#">READ MORE</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="experience__element">
+                        <div class="experience__photo experience__photo_3">
+
+                        </div>
+
+                        <div class="experience__content">
+                            <h3>Nusa Penida Escape</h3>
+                            <p>Discover the raw beauty of Nusa Penida
+                                through a seamless, fully arranged day trip
+                                designed for comfort and ease. With private
+                                transfers, a dedicated driver-guide... <a href="#">READ MORE</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="experience__element">
+                        <div class="experience__photo experience__photo_4">
+
+                        </div>
+
+                        <div class="experience__content">
+                            <h3>Uluwatu Coastal Experience</h3>
+                            <p>Explore Bali’s southern coastline through a
+                                curated mix of cultural and scenic
+                                experiences. From private charters and
+                                cliffside temple visits to the iconic Kecak
+                                dance... <a href="#">READ MORE</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="experience__element">
+                        <div class="experience__element__content">
+                            <div class="experience__photo experience__photo_5">
+
+                            </div>
+
+                            <div class="experience__content">
+                                <h3>Relaxing Massages</h3>
+                                <p>Unwind with a selection of in-villa massage
+                                    treatments designed for relaxation and
+                                    recovery. From traditional Balinese
+                                    techniques to therapeutic sessions... <a href="#">READ MORE</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience__element">
+                        <div class="experience__photo experience__photo_6">
+
+                        </div>
+
+                        <div class="experience__content">
+                            <h3>Seamless Transport</h3>
+                            <p>Enjoy seamless and reliable transportation
+                                throughout your stay with private transfers
+                                arranged for comfort and convenience. From
+                                airport pick-ups...  <a href="#">READ MORE</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="dining">
+            <div class="container">
+                <h2>In-house Dining</h2>
+                <div class="dining__container">
+                    <div class="dining__element">
+                        <div class="dining__photo"></div>
+                        <div class="dining__content">
+                            <a href="#"><h3>Buffet Selections</h3></a>
+                            <p>A thoughtfully prepared selection of dishes
+                            designed for shared dining, offering variety
+                            and ease across both lunch and evening
+                            service.... <a href="#">DOWNLOAD MENU</a></p>
+                        </div>
+                    </div>
+                    <div class="dining__element">
+                        <div class="dining__photo"></div>
+                        <div class="dining__content">
+                            <a href="#"><h3>A la Carte Selections</h3></a>
+                            <p>Individually prepared dishes crafted to order,
+                                allowing a more personalised and flexible
+                                dining experience throughout the day... <a href="#">DOWNLOAD MENU</a></p>
+                        </div>
+                    </div>
+                    <div class="dining__element">
+                        <div class="dining__photo"></div>
+                        <div class="dining__content">
+                            <a href="#"><h3>Canape Selections</h3></a>
+                            <p>A curated selection of small bites, ideal for
+                                relaxed gatherings and pre-dinner moments,
+                                served with a focus on balance and
+                                presentation.... <a href="#">DOWNLOAD MENU</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="prev">
+
+            <div class="bg"></div>
+            <h3>Oasis by Where Next</h3>
+            <p>BALI RETREAT CENTER</p>
+        </section>
+
+        <div class="reservation">
+            <div class="container">
+                <div class="left">
+                    <h3>Contact</h3>
+                    <p>
+                        Jl. Nelayan 30 B, Gang Pura Batur <br>
+                        Canggu – Kab. Badung <br>
+                        Bali, 80361 
+                    </p>
+                </div>
+                <div class="right">
+                    <form action="">
+                        <div class="wrap-container">
+                            <div class="wrap">
+                                <label for="check-in">Check-in Date</label>
+                                <input type="date" name="check-in" id="check-in">
+                            </div>
+                            <div class="wrap">
+                                <label for="check-out">Check-out Date</label>
+                                <input type="date" name="check-out" id="check-out">
+                            </div>
+                        </div>
+                        <div class="wrap-container">
+                            <div class="wrap">
+                                <label for="guest-number">Number of Guests</label>
+                                <div class="wrap-controls">
+                                    <input type="text" name="guest-number" id="guest-number" inputmode="numeric" placeholder="0">
+                                    <button class="minus" id="btnDecrease" type="button">
+                                        <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M6 12L18 12" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </button>
+                                    <button class="plus" id="btnIncrease" type="button">
+                                        <svg width="800px" height="800px" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M5 11C4.44772 11 4 10.5523 4 10C4 9.44772 4.44772 9 5 9H15C15.5523 9 16 9.44772 16 10C16 10.5523 15.5523 11 15 11H5Z" fill="#000000"/>
+                                        <path d="M9 5C9 4.44772 9.44772 4 10 4C10.5523 4 11 4.44772 11 5V15C11 15.5523 10.5523 16 10 16C9.44772 16 9 15.5523 9 15V5Z" fill="#000000"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="wrap-container">
+                            <div class="wrap">
+                                <label for="name">Name</label>
+                                <input type="text" name="name" id="name">
+                            </div>
+                            <div class="wrap">
+                                <label for="email">Email</label>
+                                <input type="email" name="email" id="email">
+                            </div>
+                        </div>
+                        <div class="wrap-text">
+                            <label for="request">Request</label>
+                            <textarea name="request" id="request" rows="5"></textarea>
+                        </div>
+                        <button class="consult" type="button">
+                            <span>Send Request</span> 
+                            <svg  width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z" ></path></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <footer class="site-footer1">
+            <div class="container">
+                <div class="extra">
+                    <div class="extra__element">
+                        <h3>Venue Location</h3>
+                        <p>
+                            Jl. Nelayan 30 B, Gang Pura Batur <br>
+                            Canggu – Kab. Badung <br>
+                            Bali, 80361 
+                        </p>
+                    </div>
+                    <div class="extra__element">
+                        <h3>Office Hours</h3>
+                        <p class="mb">
+                            Monday to Friday <br>
+                            9:00 am to 6:00 pm
+                        </p>
+                        <p>
+                            Saturday <br>
+                            9:00 am to 12:00 noon
+                        </p>
+                    </div>
+                    <div class="extra__element">
+                        <h3>Get In Touch</h3>
+                        <div class="extra__element_links">
+                            <a href="#">Email</a>
+                            <a href="#">Instagram</a>
+                        </div>
+                        <button class="inquire">
+                            Inquire Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+
+        <footer class="site-footer">
+            <div class="container">
+
+
+                <div class="site-footer cont">
+                    <div class="side">
+
+                    </div>
+                    <div class="line">
+
+                    </div>
+                    <div class="side">
+
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+    
+
+
+    <script>
+        var photorder = [
+            {
+                photourl: '',
+                caption: ''
+            },
+            
+        ]
+    </script>
+
+    <script>
+        $('.faq__element__header').click(e=>{
+            console.log(e)
+            // $(e.currentTarget).closest('.faq__element').find('.faq__element__content').toggleClass('active')
+
+            if($(e.currentTarget).closest('.faq__element').find('.faq__element__content').hasClass('active')){
+                $(e.currentTarget).closest('.faq__element').find('.faq__element__content').removeClass('active').addClass('not-active')
+                $(e.currentTarget).closest('.faq__element').find('.closed').addClass('active')
+                $(e.currentTarget).closest('.faq__element').find('.open.active').removeClass('active')
+            }else{
+                $(e.currentTarget).closest('.faq__element').find('.faq__element__content').addClass('active').removeClass('not-active')
+                $(e.currentTarget).closest('.faq__element').find('.closed.active').removeClass('active')
+                $(e.currentTarget).closest('.faq__element').find('.open').addClass('active')
+            }
+        })
+       
+        const options = {
+            root: null, // uses the viewport
+            threshold: 0.5 // triggers when 30% of the element is visible
+        };
+
+        const observerCallback = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                // Add your animation class
+                entry.target.classList.add('animate-active');
+                // Optional: Stop observing after it animates once
+                observer.unobserve(entry.target);
+                }
+        });
+        };
+
+        const observer = new IntersectionObserver(observerCallback, options);
+
+        const targetElements = document.querySelectorAll('.review__element');
+        targetElements.forEach(el => observer.observe(el));
+
+        $('#menuToggle').click(e=>{
+            $('#menuToggle').toggleClass('active')
+        })
+
+        current = 1
+        skip = false
+        setInterval(e=>{
+
+            idn = $('.photogallery-ele.active').attr('id')
+                console.log('idnas',idn)
+                idn = Number(idn.replace('photogallery-',''))
+
+                console.log('idn', idn, 'active', current)
+                ++current
+                if(current >= $('.photogallery-ele').length +1){
+                    current = 1
+                }
+                
+                $('.photogallery-ele.active').removeClass('active')
+                $(`#photogallery-${current}`).addClass('active')
+
+                $('.gallerycaption_sele-ele-inner.active').removeClass('active')
+                $(`#gallerycaption_sele-ele-inner-${current}`).addClass('active')
+
+            if(!skip){
+                skip = true
+            }else{
+                
+
+                
+            }
+            
+
+        },5000)
+
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollSmoother.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+    // 2. Create the animation
+    // gsap.to(".picture-area1", {
+    //     scale: 1.3, 
+    //     ease: "none", 
+    //     scrollTrigger: {
+    //         trigger: ".left1", 
+    //         start: "top bottom",         
+    //         end: "bottom top",           
+    //         scrub: true,                 
+    //         markers: true                
+    //     }
+    // });
+
+    const containers = document.querySelectorAll(".room__element");
+
+    containers.forEach((container) =>{
+        var picarea = container.querySelector(".picture-area")
+        if(picarea){
+            gsap.to(picarea, {
+                // scale: 1.3,
+                y: 60, 
+                ease: "none", 
+                scrollTrigger: {
+                    trigger: container, 
+                    start: "top bottom",         
+                    end: "bottom top",           
+                    scrub: true,                 
+                    markers: true                
+                }
+            });
+        }
+    })
+    hocontr = document.querySelector('.services2')
+    let gallerypics = document.querySelector('.services2 .right')
+    gsap.to(gallerypics,{
+        // top: 20,
+        y: -80,
+        // scale: 1.3,
+        scrollTrigger:{
+            trigger: hocontr,
+            start: "top bottom",         
+            end: "bottom top",           
+            scrub: true,                 
+            markers: true  
+        }
+    })
+
+    </script>
+    <script>
+        gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
+
+        // create the smooth scroller FIRST!
+        const smoother = ScrollSmoother.create({
+        content: "#scrollsmoother-container",
+        smooth: 3,
+        normalizeScroll: true,
+        ignoreMobileResize: true,
+            effects: true,
+        //preventDefault: true,
+        //ease: 'power4.out',
+        //smoothTouch: 0.1, 
+        });
+
+        let splitTextLines = gsap.utils.toArray(".services2 h2");
+
+        const tl = gsap.timeline({
+        scrollTrigger: {
+            trigger: splitTextLines,
+            start: 'top 80%',
+            end: 'bottom 80%',
+            scrub: 2,
+            markers: true,
+            toggleActions: 'play none play reset'
+        }
+        });
+
+        // const itemSplitted = new SplitText(splitTextLines, { type: 'lines' });
+		// 	tl.from(itemSplitted.lines, { y: 100, opacity: 0, stagger: 0.05, duration: 0.5, ease: 'back.inOut' });
+        const itemSplitted = new SplitType(splitTextLines, { types: 'lines' });
+
+        // Split-Type names the array 'lines', just like GSAP did
+        tl.from(itemSplitted.lines, { 
+            y: 100, 
+            opacity: 0, 
+            stagger: 0.05, 
+            duration: 1, 
+            ease: 'back.inOut' 
+        });
+
+        //here
+        // let headc = document.querySelectorAll('.site-main .content > *')
+        
+        // let docsm = document.querySelector('.site-main')
+        // headc.forEach(e => {
+        //     console.log('Animating element:', e);
+
+        //     // Split the text inside THIS specific element ('e')
+        //     const elementSplit = new SplitType(e, { types: 'lines' });
+
+        //     const tmf = gsap.timeline({
+        //         scrollTrigger: {
+        //             trigger: docsm,            // Change trigger to 'e' so each element triggers when IT hits the screen
+        //             start: 'top 80%',
+        //             end: 'bottom 80%',
+        //             scrub: 2,
+        //             markers: false,        // Set to false later so your screen doesn't get flooded with markers
+        //             toggleActions: 'play none play reset'
+        //         }
+        //     });
+
+        //     tmf.from(elementSplit.lines, {  // Target THIS element's split lines
+        //         y: 100, 
+        //         opacity: 0, 
+        //         stagger: 0.05, 
+        //         duration: 1, 
+        //         ease: 'back.inOut' 
+        //     });
+        // });
+        // let headc = document.querySelectorAll('.experienceremember .container > *')
+        // headc.forEach(e=>{
+        //     console.log('dma',e)
+
+        //     tmf = gsap.timeline({
+        //         scrollTrigger: {
+        //             trigger: splitTextLines,
+        //             start: 'top 80%',
+        //             end: 'bottom 80%',
+        //             scrub: 2,
+        //             markers: true,
+        //             toggleActions: 'play none play reset'
+        //         }
+        //     });
+
+        //     tmf.from(
+        //         itemSplitted.lines,{
+        //             y: 100, 
+        //             opacity: 0, 
+        //             stagger: 0.05, 
+        //             duration: 1, 
+        //             ease: 'back.inOut' 
+        //         }
+        //     )
+        // })
+
+
+        let headc = document.querySelectorAll('.experienceremember .container > *');
+
+// 2. Setup your GSAP timeline with ScrollTrigger
+// Note: We use the container as the trigger now, so the whole block fires together
+    const tl2 = gsap.timeline({
+    scrollTrigger: {
+        trigger: ".experienceremember .container",
+        start: 'top 80%',
+        end: 'bottom 60%',
+        scrub: 1.5,
+        markers: true,
+        toggleActions: 'play none play reset'
+    }
+});
+
+// 3. Loop through each child element to animate them safely
+headc.forEach((element) => {
+    // Check if the element contains actual text to split (h1, h2, p, span, etc.)
+    // If it's a structural div, an image, or a button, we animate it without splitting
+    const isTextElement = ['H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'P', 'SPAN', 'LI'].includes(element.tagName);
+
+    if (isTextElement && element.textContent.trim().length > 0) {
+        // Split the text element into lines
+        const itemSplitted = new SplitType(element, { types: 'lines' });
+        
+        // Animate the text lines
+        tl2.from(itemSplitted.lines, { 
+            yPercent: 100,      // Using yPercent: 100 pushes it exactly below its own bounding box
+            opacity: 0,         // Optional: keep 0 if you want a subtle fade, or remove for a hard geometric cut
+            stagger: 0.08, 
+            duration: 1.2, 
+            ease: 'power3.out'  // Smooth deceleration instead of a bounce
+        }, "-=0.6"); // "-=0.5" overlaps animations slightl2y so it flows better
+    } else {
+        // If it's an image, button, or layout div, animate the whole element together
+        tl2.from(element, {
+            y: 60,
+            opacity: 0,
+            duration: 1.2,
+            ease: 'power3.out'
+        }, "-=0.6");
+    }
+});
+
+
+        
+
+        
+    </script>
+
+    <script>
+        const checkin = $("#check-in").flatpickr({
+            minDate: "today",
+            onChange: function(selectedDates, dateStr, instance) {
+                // Automatically update Check-Out's minDate to be the day after chosen check-in
+                if (selectedDates.length > 0) {
+                    const nextDay = new Date(selectedDates[0]);
+                    nextDay.setDate(nextDay.getDate() + 1);
+                    checkout.set("minDate", nextDay);
+                }
+            }
+        })
+        const checkout = $("#check-out").flatpickr(
+
+        )
+    </script>
+
+    <script>
+        $(document).ready(function() {
+  
+        // 1. Restrict input to numbers only
+        $('#guest-number').on('input', function() {
+            // Remove any character that is not a digit
+            this.value = this.value.replace(/[^0-9]/g, '');
+        });
+
+        // 2. Increase value by 1 on click
+        $('#btnIncrease').on('click', function() {
+            let currentVal = parseInt($('#guest-number').val()) || 0;
+            $('#guest-number').val(currentVal + 1);
+        });
+
+        // 3. Decrease value by 1 on click
+        $('#btnDecrease').on('click', function() {
+            let currentVal = parseInt($('#guest-number').val()) || 0;
+            // Optional: Prevent dropping below 0
+            if (currentVal > 0) {
+            $('#guest-number').val(currentVal - 1);
+            }
+        });
+
+        });
+    </script>
+
+    <script>
+        $('li.gallery').hover(e=>{
+            console.log('asd', e.currentTarget)
+            ids = $(e.currentTarget).attr('id')
+            console.log('mm',ids)
+            $('img.gallery-img').removeClass('active')
+            $(`img#${ids}`).addClass('active')
+        })
+
+
+
+        ScrollTrigger.create({
+        trigger: ".review .left-container",
+        start: "top top", // Pins when the top of the element hits the top of the viewport
+        endTrigger: ".review ", // Keeps pinning until the bottom of this container is reached
+        end: "bottom top", 
+        pin: true,            // This turns on the "sticky" behavior safely under ScrollSmoother
+        pinSpacing: false     // Keeps layout flow normal without pushing elements below it
+        });
+    </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.2/min/tiny-slider.js"></script>
+
+    <script>
+        $('.small-carousel-container')
+
+        var slider = tns({
+            container: '.small-carousel-container',
+            items: 1,
+            controls: false,
+
+        })
+
+        $('.small-carousel-controls-left-bungalow').click(e=>{
+            slider.goTo('prev')
+        })
+        $('.small-carousel-controls-right-bungalow').click(e=>{
+            slider.goTo('next')
+        })
+    </script>
+</body>
+</html>
