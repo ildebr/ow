@@ -103,6 +103,31 @@
   font-weight: 600;
 }
 
+.experienceremember .btn-container {
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.experienceremember .btn-container button {
+  background-color: #ffffff;
+  border-radius: 5px;
+  font-size: 16px;
+  padding: 11px 38px;
+  border: none;
+  color: #303030;
+  letter-spacing: 1px;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 1px 1px 4px 2px rgba(3, 3, 3, 0.4);
+  -webkit-box-shadow: 1px 1px 4px 2px rgba(3, 3, 3, 0.4);
+  -moz-box-shadow: 1px 1px 4px 2px rgba(3, 3, 3, 0.4);
+}
+.experienceremember .btn-container-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
 .cta-main {
   background-color: green;
   padding: 7px 14px;
@@ -991,6 +1016,17 @@
   display: block;
 }
 
+@media (max-width: 650px) {
+  .services2 .container {
+    grid-template-columns: 1fr;
+  }
+  .services2 .right {
+    display: none;
+  }
+  .amenities {
+    display: none;
+  }
+}
 .experienceremember {
   text-align: center;
   padding: 3rem 0;
