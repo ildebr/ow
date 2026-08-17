@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style/style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.slim.js" integrity="sha256-UgvvN8vBkgO0luPSUl2s8TIlOSYRoGFAX4jlCIm9Adc=" crossorigin="anonymous"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.4/tiny-slider.css">
+</head>
+<body class="room-page">
+
+    <div id="scrollsmoother-container">
+        <nav class="site-nav">
+            <div class="container">
+                <div class="sm"></div>
+                <div class="xl">
+                    <div class="left">
+
+                    </div>
+                    <div class="right">
+                        <div class="links"></div>
+                        <div class="site-nav-hero">
+                            <div class="site-nav--cta">
+                                <a href="#" class="cta">Booking</a>
+                            </div>
+
+                            <div id="menuToggle">
+                                <!--
+                                A fake / hidden checkbox is used as click reciever,
+                                so you can use the :checked selector on it.
+                                -->
+                                <!-- <input type="checkbox" id="menuCheckbox" /> -->
+                                
+                                <!--
+                                Some spans to act as a hamburger.
+                                
+                                They are acting like a real hamburger,
+                                not that McDonalds stuff.
+                                -->
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                
+                                <!--
+                                Too bad the menu has to be inside of the button
+                                but hey, it's pure CSS magic.
+                                -->
+                                <ul id="menu">
+                                <!-- 
+                                We can use a label here to close upon click (when doing same page navigation), this
+                                does require a slight bit of JS.
+                                -->
+                                <li>
+                                    <a href="#">
+                                    <label for="menuCheckbox" onclick="this.parentNode.click();">Home</label>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#about">
+                                    <label for="menuCheckbox" onclick="this.parentNode.click();">About</label>
+                                    </a>
+                                </li>
+                                
+                                <!-- These just close the menu -->
+                                <li><label for="menuCheckbox"><a>Info</a></label></li>
+                                <li><label for="menuCheckbox"><a>Contact</a></label></li>
+                                
+                                <!-- Or just use regular URLs -->
+                                <li>
+                                    <a href="https://erikterwan.com/" target="_blank">Show me more</a>
+                                </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <div class="menuexpanded">
+            <div class="menuexpanded-hero">
+                <div class="menuexpanded-cont">
+                    
+                        
+                        <div class="menuexpanded-cont2">
+                            <div class="menu-photo" id="menu-photo1"></div>
+                            <div class="menu-photo" id="menu-photo2"></div>
+                            <a href="#gallery">Gallery</a>
+                            <a href="#about">About us</a>
+                            <a href="#about">Rooms</a>
+                            <a href="#about"></a>
+
+
+                            <p>
+                                Jl. Nelayan 30 B, Gang Pura Batur <br>
+                                Canggu – Kab. Badung <br>
+                                Bali, 80361 
+                            </p>
+                            
+                        </div>
+                    
+                </div>
+                <div class="menuexpanded-blur">
+
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="room-page-detail">
+            <div class="left" style="background-image: url('../img/room/OASIS_175_BUNGALOW 2.jpg');">
+                <div class="room-page-detail-header">
+                    <h2>Bungalow</h2>
+                </div>
+
+                <div class="room-page-detail-layout">
+                    <img src="../img/room/bungalow-plane.png" alt="">
+                </div>
+
+                <div class="room-page-detail-photos">
+                    <button>
+                        <img src="../img/room/OASIS_175_BUNGALOW 2.jpg" alt="">
+                    </button>
+                    <button>
+                        <img src="../img/room/OASIS_229_HOTELRICEFIELD.jpg" alt="">
+                    </button>
+                </div>
+            </div>
+            <div class="right">
+                <h3>Bungalow</h3>
+
+
+                <p>Designed as a quiet haven for rest and reflection, this light-filled room blends minimalist design with natural, organic textures. Soft, sun-bleached linen linens, reclaimed wood accents, and warm alabaster lighting create an immediate sense of calm. Floor-to-ceiling windows look out directly onto the surrounding forest, inviting nature inside while maintaining complete privacy. Step onto the private balcony with your morning tea, or unwind in the deep soaking tub after a day of practice. Every detail—from the blackout linen drapes to the subtle essential oil diffusers—is crafted to help you unplug and reset.</p>
+                <p>APROX. 500 SQ FT</p>
+
+                <button class="book">Book</button>
+                <!-- <h4>Amenities</h4>
+                <ul>
+                    <li>1 King Bed</li>
+                    <li>1 En-suite Shower</li>
+                    <li>1 Desk</li>
+                    <li>Mini-Fridge</li>
+                    <li>Pool-side Terrace / Pool-View Balcony</li>
+                </ul> -->
+                <div class="line"></div>
+                <div class="amenity_box">
+                    <h4>Amenities</h4>
+                    <div class="amenity">
+                        <div class="amenity_element">
+                            <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 5V19M3 16H21M21 19V13.2C21 12.0799 21 11.5198 20.782 11.092C20.5903 10.7157 20.2843 10.4097 19.908 10.218C19.4802 10 18.9201 10 17.8 10H11V15.7273M7 12H7.01M8 12C8 12.5523 7.55228 13 7 13C6.44772 13 6 12.5523 6 12C6 11.4477 6.44772 11 7 11C7.55228 11 8 11.4477 8 12Z" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+
+                            <p>1 King Bed</p>
+                        </div>
+
+                        <div class="amenity_element">
+                            <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 6C15.3137 6 18 8.68629 18 12V13H6L6 12C6 8.68629 8.68629 6 12 6ZM12 6V4M8 17H8.01M8 20H8.01M12 17H12.01M12 20H12.01M16 17H16.01M16 20H16.01" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <p>En-suite Shower</p>
+                        </div>
+
+                        <div class="amenity_element">
+                            <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 6C15.3137 6 18 8.68629 18 12V13H6L6 12C6 8.68629 8.68629 6 12 6ZM12 6V4M8 17H8.01M8 20H8.01M12 17H12.01M12 20H12.01M16 17H16.01M16 20H16.01" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <p>1 Desk</p>
+                        </div>
+
+                        <div class="amenity_element">
+                            <svg width="800px" height="800px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+
+                                <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                                    <g id="Education" transform="translate(-720.000000, 0.000000)">
+                                        <g id="desk_line" transform="translate(720.000000, 0.000000)">
+                                            <path d="M24,0 L24,24 L0,24 L0,0 L24,0 Z M12.5934901,23.257841 L12.5819402,23.2595131 L12.5108777,23.2950439 L12.4918791,23.2987469 L12.4918791,23.2987469 L12.4767152,23.2950439 L12.4056548,23.2595131 C12.3958229,23.2563662 12.3870493,23.2590235 12.3821421,23.2649074 L12.3780323,23.275831 L12.360941,23.7031097 L12.3658947,23.7234994 L12.3769048,23.7357139 L12.4804777,23.8096931 L12.4953491,23.8136134 L12.4953491,23.8136134 L12.5071152,23.8096931 L12.6106902,23.7357139 L12.6232938,23.7196733 L12.6232938,23.7196733 L12.6266527,23.7031097 L12.609561,23.275831 C12.6075724,23.2657013 12.6010112,23.2592993 12.5934901,23.257841 L12.5934901,23.257841 Z M12.8583906,23.1452862 L12.8445485,23.1473072 L12.6598443,23.2396597 L12.6498822,23.2499052 L12.6498822,23.2499052 L12.6471943,23.2611114 L12.6650943,23.6906389 L12.6699349,23.7034178 L12.6699349,23.7034178 L12.678386,23.7104931 L12.8793402,23.8032389 C12.8914285,23.8068999 12.9022333,23.8029875 12.9078286,23.7952264 L12.9118235,23.7811639 L12.8776777,23.1665331 C12.8752882,23.1545897 12.8674102,23.1470016 12.8583906,23.1452862 L12.8583906,23.1452862 Z M12.1430473,23.1473072 C12.1332178,23.1423925 12.1221763,23.1452606 12.1156365,23.1525954 L12.1099173,23.1665331 L12.0757714,23.7811639 C12.0751323,23.7926639 12.0828099,23.8018602 12.0926481,23.8045676 L12.108256,23.8032389 L12.3092106,23.7104931 L12.3186497,23.7024347 L12.3186497,23.7024347 L12.3225043,23.6906389 L12.340401,23.2611114 L12.337245,23.2485176 L12.337245,23.2485176 L12.3277531,23.2396597 L12.1430473,23.1473072 Z" id="MingCute" fill-rule="nonzero">
+
+                            </path>
+                                            <path d="M2,6 C2,5.44772 2.44772,5 3,5 L21,5 C21.5523,5 22,5.44772 22,6 C22,6.55228 21.5523,7 21,7 L21,19 C21,19.5523 20.5523,20 20,20 C19.4477,20 19,19.5523 19,19 L19,17 L15.5,17 C14.6716,17 14,16.3284 14,15.5 L14,11 L5,11 L5,19 C5,19.5523 4.55228,20 4,20 C3.44772,20 3,19.5523 3,19 L3,7 C2.44772,7 2,6.55228 2,6 Z M19,15 L19,11 L16,11 L16,15 L19,15 Z M19,9 L19,7 L16,7 L16,9 L19,9 Z M14,9 L5,9 L5,7 L14,7 L14,9 Z" id="形状" fill="#09244B">
+
+                            </path>
+                                        </g>
+                                    </g>
+                                </g>
+                            </svg>
+                            <p>Pool-side Terrace</p>
+                        </div>
+
+
+                        <div class="amenity_element">
+                            <svg fill="#000000" width="800px" height="800px" viewBox="-25.67 0 122.88 122.88" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  style="enable-background:new 0 0 71.54 122.88" xml:space="preserve">
+
+                            <g>
+
+                            <path d="M6.14,0H65.4c1.69,0,3.23,0.69,4.34,1.8c1.11,1.11,1.8,2.65,1.8,4.34v29.67v73.73c0,1.69-0.69,3.23-1.8,4.34 c-1.11,1.11-2.65,1.8-4.34,1.8h-4.89v2.72c0,2.47-2.02,4.49-4.49,4.49l0,0c-2.47,0-4.49-2.02-4.49-4.49v-2.72H20.17v2.72 c0,2.47-2.02,4.49-4.49,4.49l0,0c-2.47,0-4.49-2.02-4.49-4.49v-2.72H6.14c-1.69,0-3.23-0.69-4.34-1.8c-1.11-1.11-1.8-2.65-1.8-4.34 V35.81V6.14C0,4.45,0.69,2.91,1.8,1.8C2.91,0.69,4.45,0,6.14,0L6.14,0z M10.2,44.89c0-1.34,1.09-2.43,2.43-2.43 c1.34,0,2.43,1.09,2.43,2.43v20.4c0,1.34-1.09,2.43-2.43,2.43c-1.34,0-2.43-1.09-2.43-2.43V44.89L10.2,44.89z M10.2,10.39 c0-1.34,1.09-2.43,2.43-2.43c1.34,0,2.43,1.09,2.43,2.43v15.15c0,1.34-1.09,2.43-2.43,2.43c-1.34,0-2.43-1.09-2.43-2.43V10.39 L10.2,10.39z M4.87,33.37h61.81V6.14c0-0.35-0.14-0.67-0.38-0.9c-0.23-0.23-0.55-0.38-0.9-0.38H6.14c-0.35,0-0.67,0.14-0.9,0.38 c-0.23,0.23-0.38,0.55-0.38,0.9V33.37L4.87,33.37z M66.67,38.24H4.87v71.29c0,0.35,0.14,0.67,0.38,0.9 c0.23,0.23,0.55,0.38,0.9,0.38H65.4c0.35,0,0.67-0.14,0.9-0.38c0.23-0.23,0.38-0.55,0.38-0.9V38.24L66.67,38.24z"/>
+
+                            </g>
+
+                            </svg>
+                            <p>1 Mini-Fridge</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="line"></div>
+
+                <p class="simple">
+                    We offer a rich variety of experiences both on-site and beyond. Whether you prefer to relax in-house with curated local activities or venture outdoors for guided tours, scuba diving, and scenic hikes, we have something to match every taste. Let us help you curate the perfect mix of adventure and relaxation.
+                </p>
+                <button class="book">View</button>
+
+                
+                <h2>Rooms</h2>
+                <div class="otherroom">
+                    <div class="ele">
+                        <img src="../img/gallery/2.jpg" alt="">
+
+                        <h4>King suite</h4>
+                    </div>
+
+                    <div class="ele">
+                        <img src="../img/gallery/2.jpg" alt="">
+
+                        <h4>King suite</h4>
+                    </div>
+                    <div class="ele">
+                        <img src="../img/gallery/2.jpg" alt="">
+
+                        <h4>King suite</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        
+
+    </div>
+
+
+    <footer class="site-footer1">
+            <div class="container">
+                <div class="extra">
+                    <div class="extra__element">
+                        <h3>Venue Location</h3>
+                        <p>
+                            Jl. Nelayan 30 B, Gang Pura Batur <br>
+                            Canggu – Kab. Badung <br>
+                            Bali, 80361 
+                        </p>
+                    </div>
+                    <div class="extra__element">
+                        <h3>Office Hours</h3>
+                        <p class="mb">
+                            Monday to Friday <br>
+                            9:00 am to 6:00 pm
+                        </p>
+                        <p>
+                            Saturday <br>
+                            9:00 am to 12:00 noon
+                        </p>
+                    </div>
+                    <div class="extra__element">
+                        <h3>Get In Touch</h3>
+                        <div class="extra__element_links">
+                            <a href="#">Email</a>
+                            <a href="#">Instagram</a>
+                        </div>
+                        <button class="inquire">
+                            Inquire Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+
+        <footer class="site-footer">
+            <div class="container">
+
+
+                <div class="site-footer cont">
+                    <div class="side">
+
+                    </div>
+                    <div class="line">
+
+                    </div>
+                    <div class="side">
+
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <div class="ws-logo">
+        <img src="../img/whatsapp-icon.png" alt="whatsapp-icon" class="ws-icon">
+    </div>
+    
+    <script>
+        $('.room-page-detail-photos img').click(e=>{
+            $('.room-page-detail .left').attr('style', `background-image: url('${$(e.currentTarget).attr('src')}');`)
+        })
+    </script>
+</body>
+</html>
