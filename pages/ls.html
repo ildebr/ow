@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tiny Slider Example</title>
+  <!-- 1. CSS Dependency -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.4/tiny-slider.css">
+</head>
+<body>
+
+  <div class="otherroom">
+    <div class="ele">
+      <img src="../img/room/OASIS_229_HOTELRICEFIELD.jpg" alt="">
+      <div class="ele_text">
+        <h4>Premiere King suite</h4>
+        <p>SUIT COUNT: 4</p>
+        <button class="book">View King Suite</button>
+      </div>
+    </div>
+    <div class="ele">
+      <img src="../img/18.jpg" alt="">
+      <div class="ele_text">
+        <h4>King suite</h4>
+        <p>SUIT COUNT: 4</p>
+        <button class="book">View King Suite</button>
+      </div>
+    </div>
+    <div class="ele">
+      <img src="../img/19.jpg" alt="">
+      <div class="ele_text">
+        <h4>Shared Suite</h4>
+        <p>SUIT COUNT: 4</p>
+        <button class="book">View King Suite</button>
+      </div>
+    </div>
+    <div class="ele">
+      <img src="../img/19.jpg" alt="">
+      <div class="ele_text">
+        <h4>Quad Suite</h4>
+        <p>SUIT COUNT: 4</p>
+        <button class="book">View King Suite</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. JS Dependency -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.4/min/tiny-slider.js"></script>
+  
+  <!-- 3. Initialization Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var slider = tns({
+        container: '.otherroom',
+        items: 2,
+        controls: false,
+        mouseDrag: true
+      });
+    });
+  </script>
+</body>
+</html>

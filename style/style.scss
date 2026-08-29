@@ -6,6 +6,10 @@
     box-sizing: border-box;
 }
 
+body{
+    overflow-x: hidden;
+}
+
 .container{
     width: 100%;
     max-width: 1200px;
@@ -665,6 +669,7 @@
             flex-grow: 1;
         }
     }
+    
 
     
 
@@ -1518,6 +1523,7 @@ transform: rotate(45deg) translate(-3px, -3px);
             display: flex;
             gap: 10px;
                 justify-content: end;
+                align-items: center;
         }
     }
 
@@ -1545,12 +1551,12 @@ transform: rotate(45deg) translate(-3px, -3px);
 @media (min-width: 800px) {
     .site-nav{
         .xl{
-            display: none;
+            // display: none;
 
         }
     }
     .menuexpanded{
-        display: none;
+        // display: none;
     }
 }
 
@@ -2454,7 +2460,7 @@ button.consult{
                 font-family: 'Karla',sans-serif;
             }
         }
-        .left{
+        .left-hero,.romm-page-detail-photo-container{
             position: relative;
             height: 100vh;
             width: 100%;
@@ -2497,7 +2503,7 @@ object-fit: contain;
         }
 
         .right{
-            padding: 2rem;
+            // padding: 2rem;
             .simple{
                 font-family: 'Karla', sans-serif;
                 font-size: 20px;
@@ -2542,9 +2548,15 @@ object-fit: contain;
                 grid-template-columns: 1fr 1fr 1fr 1fr;
                 gap: 20px;
                 padding-left: 15px;
+                margin-top: 20px;
+
+                
+                
+
+                
 
                 &_box{
-                    display: grid;
+                    // display: grid;
                     font-size: 25px;
                     grid-template-columns: 10ch auto;
                     h4{
@@ -2555,6 +2567,23 @@ object-fit: contain;
                         margin-bottom: 15px;
                     }
                 }
+
+                &_box_1{
+                    
+
+                    background-color: color(srgb 0.9345 0.8982 0.844);
+                    padding: 3rem;
+                    display: flex !important;
+                    flex-direction: column;
+                    display: none !important;
+
+                    h4{
+                        font-weight: 800 !important;
+                        font-size: 48px !important;
+                    }
+                }
+
+                
                 
                 &_element{
                     height: 110px;
@@ -2570,6 +2599,36 @@ object-fit: contain;
                     font-weight: 700;
                     background-color: rgb(247, 247, 247);
 
+                }
+
+                &_box_2{
+                    .amenity{
+                        display: flex;
+                        flex-direction: column;
+
+                    }
+
+                    .half-pic{
+                        padding: 10px 20px 10px;
+                    }
+
+                    .amenity-pic{
+                        max-width: 100%;
+                        border-radius: 5px;
+                        // padding: 10px 20px 10px;
+                        max-width: 500px;
+                        margin: 0 auto;
+                        display: block;
+                        margin-top: 35px;
+                    }
+                    .amenity_element{
+                        display: flex;
+                    flex-direction: row;
+                        justify-content: start;
+                        gap: 10px;
+                        height: auto;
+                        font-weight: 400;
+                    }
                 }
                 svg{
                     height: 30px;
@@ -2593,25 +2652,71 @@ object-fit: contain;
                 margin-top: 20px;
             }
 
+            h2{
+                margin-bottom: 20p;
+            }
+
+            .mb{
+                margin-bottom: 20px;
+            }
+
             .otherroom{
-                display: flex;
-                gap: 20px;
+                // display: flex;
+                gap: 40px;
+                display: grid;
+
+                grid-template-columns: 1fr;
+                // .ele{
+                //     background-color: white;
+                //     border-radius: 5px;
+                //     padding: 10px;
+                //     width: 220px;
+                //     background-color: color(srgb 0.9687 0.9688 0.9689);
+                //     img{
+                //         height: 150px;
+                //         width: 100%;
+                //         object-fit: cover;
+                //         border-radius: 5px;
+                //     }
+
+                //     h4{
+                //         font-size: 20px;
+                //         font-family: 'Karla', sans-serif;
+                //     }
+                // }
+
                 .ele{
-                    background-color: white;
-                    border-radius: 5px;
-                    padding: 10px;
-                    width: 220px;
-                    background-color: color(srgb 0.9687 0.9688 0.9689);
+                    h4{
+                        margin-top: 10px;
+                        font-weight: 400;
+                        font-size: 22px;
+                        font-family: 'Karla', sans-serif;
+                    }
+                    p{
+                        font-family: 'Karla', sans-serif;
+                        font-size: 16px;
+                    }
                     img{
-                        height: 150px;
-                        width: 100%;
-                        object-fit: cover;
-                        border-radius: 5px;
+                        max-width: 100%;
+                    }
+                    img{
+                        border-radius: 10px;
+                    }
+                    h4{
+                        font-family: 'Vollkorn', serif;
+                        font-weight: 500;
+                    }
+                    p{
+                        padding: 0;
                     }
 
+                }
+            }
+
+            .otherroom{
+                .ele{
                     h4{
-                        font-size: 20px;
-                        font-family: 'Karla', sans-serif;
+                        font-size: 25px;
                     }
                 }
             }
@@ -2622,6 +2727,8 @@ object-fit: contain;
 @media (max-width: 600px) {
     .room-page{
     &-detail{
+
+        
 
         &-header{
             h2{
@@ -2680,5 +2787,525 @@ object-fit: contain;
             }
         }
     }
+
+
+    video{
+        width: 100%;
+    }
 }
 }
+
+
+.halfs{
+    display: grid;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    p{
+        padding: 0 !important;
+    }
+
+    h3,p{
+        margin-bottom: 25px;
+    }
+}
+
+@media (min-width: 700px) {
+    .room-page{
+        &-detail{
+            
+            // display: grid;
+            // grid-template-columns: 1fr 1fr;
+
+            .right{
+                .otherroom{
+                    display: grid;
+                    // display: flex !important;
+                    grid-template-columns: 1fr 1fr;
+                }
+            }
+        }
+    }
+}
+.left-xl{
+    display: none;
+}
+
+@media (min-width: 1000px) {
+    .hide-xl{
+        display: none;
+    }
+    .room-page{
+        &-detail{
+            // display: grid;
+            // grid-template-columns: 1fr 1fr;
+
+            .right{
+                .otherroom{
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+
+                    .ele{
+                        display: grid;
+                        grid-template-columns: 1fr 1fr;
+                        gap: 20px;
+
+                        &_text{
+                            text-align: right;
+                            grid-row: 1;
+                                display: flex;
+                            flex-direction: column;
+                            justify-content: flex-end;
+                        }
+                    }
+
+
+                }
+            }
+        }
+    }
+
+    .left-hero{
+        display: none;
+
+    }
+
+    .left-xl{
+        display: block;
+    }
+}
+
+.left-xl{
+    padding-bottom: 5rem;
+    .parts{
+        display: grid;
+        grid-template-columns: 60% 40%;
+        margin: 0 auto;
+        max-width: 1300px;
+        padding: 0 2rem;
+    }
+
+    .partsr{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-top: 10rem;
+        
+
+        .romm-page-detail-photo-container{
+            max-height: 600px;
+            border-radius: 5px;
+        }
+    }
+
+    .partsl{
+        padding: 2rem;
+        padding-top: 5rem;
+
+        h3{
+            font-size: 50px;
+            font-family: 'Karla',serif;
+            margin-bottom: 20px;
+        }
+
+        p{
+            max-width: 460px;
+            font-size: 20px;
+            font-weight: 400;
+            color: rgb(62, 62, 62);
+            font-weight: 300;
+            line-height: 1.5;
+            font-family: 'Ro';
+            margin-bottom: 30px;
+        }
+    }
+
+
+    img{
+        max-width: 100%;
+    }
+}
+
+h3{
+    font-family: 'Vollkorn', serif;
+}
+
+.room-page{
+    .site-nav{
+        // padding-top: 1rem;
+        padding-top: 0;
+        background-color: white;
+        // padding-bottom: 1rem;
+        margin-bottom: 0;
+        // pad
+        height: fit-content;
+
+        .container{
+            padding-top: 1rem;
+            padding-bottom: 0;
+        }
+        .xl{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+
+            img{
+                filter: invert(1);
+                height: 60px;
+                // width: 100px;
+                /* background-color: black; */
+                border-radius: 1000px;
+                object-fit: contain;
+                // padding: 10px;
+            }
+            .site-nav-hero{
+                height: fit-content;
+            }
+        }
+    }
+}
+
+.room-vid{
+    max-width: 100%;
+    margin: 0 auto;
+    display: block;
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+
+    video{
+        width: 100%;
+        max-width: 1420px;
+        max-width: 100%;
+        max-height: 100vh;
+        object-fit: cover;
+        display: block;
+        margin: 0 auto;
+    }
+}
+
+.floor-plan{
+    max-width: 100%;
+    margin: 0 auto;
+
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+.floor-section{
+    padding: 4rem 0;
+    padding-bottom: 12rem;
+}
+.floor-section{
+    background-color: #f8f8f3;
+}
+
+
+.floor-pic{
+    position: relative;
+    height: 100vh;
+    max-height: 600px;
+
+    video{
+        // max-height: 600px;
+        height: 100%;
+        padding: 5px;
+        background: black;
+    }
+
+    .div{
+        
+
+        position: relative;
+        bottom: 0;
+        top: -40px;
+        left: 50%;
+        width: 300px;
+        transform: translateX(-50%);
+
+        img{
+            padding: 5px;
+            background: white;
+            margin: 0;
+        }
+    }
+}
+
+@media (min-width: 700px) {
+    .floor-pic{
+        .div{
+            position: absolute;
+            bottom: -120px;
+            left: 40%;
+            width: 300px;
+            bottom: -170px;
+            top: unset;
+            right: 0px;
+            transform: unset;
+
+        }
+    }
+}
+
+@media (min-width: 1080px) {
+    .floor-section{
+        padding-bottom: 4rem;
+    }
+    .floor-pic{
+        .div{
+            left: 90%;
+            bottom: 40px;
+
+        }
+    }
+}
+
+.floor{
+    
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+.container-r{
+                max-width: 1440px;
+                margin: 0 auto;
+                padding: 2rem;
+            }
+
+@media (max-width: 899px) {
+    .room-page{
+        .amenity_halfs{
+            .amenity-pic{
+                max-width: 100% !important;
+                // img{
+                //     max-width: 100%;
+                // }
+            }
+        }
+    }
+}
+@media (min-width: 900px) {
+    .site-nav{
+        .container{
+            
+        }
+    }
+    .room-page{
+        &-detail{
+            .right{
+                // max-width: 1440px;
+                // margin: 0 auto;
+            }
+
+            .container-r{
+                max-width: 1440px;
+                margin: 0 auto;
+                padding: 2rem;
+            }
+        }
+        .floor-plan-section{
+            max-width: 650px;
+        }
+        .halfsf{
+            // display: grid;
+            // grid-template-columns: 6fr 4fr;
+            // gap: 40px;
+        }
+
+        .amenity_halfs{
+            display: grid;
+            grid-template-columns: 5fr 5fr;
+            gap: 40px;
+
+            .amenity-pic{
+                padding: 0;
+                border-radius: 10px;
+                margin-top: 0 !important;
+                width: 100%;
+                max-width: 100%;
+
+            }
+
+            .half-pic{
+                grid-row: 1;
+                grid-column: 1/2;
+            }
+        }
+
+
+    }
+}
+
+.book {
+background-color: black;
+padding: 8px 30px;
+border-radius: 5px;
+color: white;
+border: none;
+font-size: 20px;
+font-family: "Karla", sans-serif;
+margin-top: 20px;
+}
+
+.activities-cont{
+    padding: 4rem 0;
+}
+.rooms-c{
+    padding: 90px 0;
+    padding-bottom: 8rem;
+}
+.room-page{
+
+    .site-nav{
+        transition: .4s ease;
+        background-color: transparent ;
+        margin-bottom: -80px;
+        &.scroll-x{
+            background-color: white;
+        }
+    }
+    .room-activity{
+        position: relative;
+        height: 500px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        border-radius: 10px;
+        overflow: hidden;
+        
+        &:hover{
+            img{
+                scale: 1.1;
+            }
+        }
+        &-container{
+            display: flex;
+            gap: 10px;
+            flex-direction: column;
+            margin-top: 40px;
+        }
+        &-text{
+            height: 100%;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            z-index: 3;
+            padding: 15px;
+
+            *,p{
+                color: white !important;
+                margin: 0;
+                padding: 0 !important;
+                font-family: "Karla", "Inter", sans-serif;
+            }
+            h4{
+                font-size: 25px;
+                font-family: "Vollkorn", serif;
+                font-weight: 400;
+                margin-top: 10px;
+                margin-bottom: 15px;
+                text-transform: capitalize;
+            }
+            p{
+                font-size: 18px;
+                max-width: 50%;
+            }
+        }
+        img{
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            transition: .4s ease;
+            object-fit: cover;
+        }
+        &-bg{
+            background-color: rgba(0, 0, 0, 0.415);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 2;
+
+        }
+
+    }
+}
+
+
+@media (min-width: 700px) {
+    .room-page{
+        .room-activity{
+            &-container{
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    }
+}
+
+@media (min-width: 1000px) {
+    .room-page{
+        .room-activity{
+            &-container{
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+    }
+}
+
+@media (min-width: 1200px) {
+    .room-page{
+        .room-activity{
+            &-container{
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+    }
+}
+
+@media (min-width: 1400px) {
+    .room-page{
+        .room-activity{
+            &-container{
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+    }
+}
+
+// .left-xl{
+//     display: none;
+// }
+
+.prev-btn{
+    background-color: #ffffff;
+    border-radius: 5px;
+    font-size: 16px;
+    padding: 11px 38px;
+    border: none;
+    color: #303030;
+    letter-spacing: 1px;
+    font-size: 12px;
+    font-weight: 600;
+
+    color: white;
+    font-size: 18px;
+    font-family: 'Karla', sans-serif;
+    font-weight: 700;
+    z-index: 10;
+    color: #303030;
+    text-decoration: none;
+    text-transform: uppercase;
+    margin-top: 15px;
+}
+
