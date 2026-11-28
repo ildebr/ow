@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style/style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.slim.js" integrity="sha256-UgvvN8vBkgO0luPSUl2s8TIlOSYRoGFAX4jlCIm9Adc=" crossorigin="anonymous"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.4/tiny-slider.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap" rel="stylesheet">
+
+
+
+</head>
+<body class="rooms-page">
+
+    <div id="scrollsmoother-container">
+        <div class="booking-initial">
+
+        </div>
+        
+        <!-- <nav class="site-nav2">
+            <div class="container">
+                <div class="logo">
+                    <a href="/">
+                        <img src="../img/logoe.png" class="site-nav2-logo" alt="logo">
+                    </a>
+                </div>
+                <div id="menuToggle">
+                   
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    
+                    
+                    <ul id="menu">
+                   
+                    <li>
+                        <a href="#">
+                        <label for="menuCheckbox" onclick="this.parentNode.click();">Home</label>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#about">
+                        <label for="menuCheckbox" onclick="this.parentNode.click();">About</label>
+                        </a>
+                    </li>
+                    
+                    
+                    <li><label for="menuCheckbox"><a>Info</a></label></li>
+                    <li><label for="menuCheckbox"><a>Contact</a></label></li>
+                    
+                    
+                    <li>
+                        <a href="https://erikterwan.com/" target="_blank">Show me more</a>
+                    </li>
+                    </ul>
+                </div>
+                <div class="menuextended">
+                    <div class="menuheader menuheader-expand">
+                        <span>THE VENUE</span>
+
+                        <div class="menuheader-ext">
+                            <a href="#">Suites</a>
+                            <a href="#">Facilities</a>
+                            <a href="#">Support</a>
+                        </div>
+                    </div>
+                    <a href="#" class="menuheader">
+                        <span>HOST RETREATS & GATHERINGS</span>
+                    </a>
+                    <a href="#" class="menuheader">
+                        <span>PHOTOSHOOTS</span>
+                    </a>
+                    <a href="#" class="menuheader">
+                        <span>ABOUT US</span>
+                    </a>
+                    <a href="#" class="menuheader res">
+                        <span class="">RESERVATION</span>
+                    </a>
+                </div>
+            </div>
+        </nav> -->
+
+        <nav class="site-nav2">
+            <div class="container">
+                <div class="logo">
+                    <a href="/">
+                        <img src="../img/logoe.png" class="site-nav2-logo" alt="logo">
+                    </a>
+                </div>
+                <div id="menuToggle">
+                    <!--
+                    A fake / hidden checkbox is used as click reciever,
+                    so you can use the :checked selector on it.
+                    -->
+                    <!-- <input type="checkbox" id="menuCheckbox" /> -->
+                    
+                    <!--
+                    Some spans to act as a hamburger.
+                    
+                    They are acting like a real hamburger,
+                    not that McDonalds stuff.
+                    -->
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    
+                    <!--
+                    Too bad the menu has to be inside of the button
+                    but hey, it's pure CSS magic.
+                    -->
+                    <ul id="menu">
+                    <!-- 
+                    We can use a label here to close upon click (when doing same page navigation), this
+                    does require a slight bit of JS.
+                    -->
+                    <li>
+                        <a href="#">
+                        <label for="menuCheckbox" onclick="this.parentNode.click();">Home</label>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#about">
+                        <label for="menuCheckbox" onclick="this.parentNode.click();">About</label>
+                        </a>
+                    </li>
+                    
+                    <!-- These just close the menu -->
+                    <li><label for="menuCheckbox"><a>Info</a></label></li>
+                    <li><label for="menuCheckbox"><a>Contact</a></label></li>
+                    
+                    <!-- Or just use regular URLs -->
+                    <li>
+                        <a href="https://erikterwan.com/" target="_blank">Show me more</a>
+                    </li>
+                    </ul>
+                </div>
+                <div class="menuextended">
+                    <div class="menuheader menuheader-expand">
+                        <span>The Venue</span>
+
+                        <div class="menuheader-ext">
+                            <a href="#">Suites</a>
+                            <a href="#">Facilities</a>
+                            <a href="#">Support</a>
+                        </div>
+                    </div>
+                    <a href="#" class="menuheader">
+                        <span>Host Retreats & Gatherings</span>
+                    </a>
+                    <a href="#" class="menuheader">
+                        <span>Photoshoots</span>
+                    </a>
+                    <a href="#" class="menuheader">
+                        <span>About Us</span>
+                    </a>
+                    <a href="#" class="menuheader res">
+                        <span class="">Reservation</span>
+                    </a>
+                    <a href="#" class="menuheader booknow">
+                        <span class="">Book Now</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+
+        <div class="menuexpanded">
+            <div class="menuexpanded-hero">
+                <div class="menuexpanded-cont">
+                    
+                        
+                        <div class="menuexpanded-cont2">
+                            <div class="menu-photo" id="menu-photo1"></div>
+                            <div class="menu-photo" id="menu-photo2"></div>
+                            <a href="#gallery">Gallery</a>
+                            <a href="#about">About us</a>
+                            <a href="#about">Rooms</a>
+                            <a href="#about"></a>
+
+
+                            <p>
+                                Jl. Nelayan 30 B, Gang Pura Batur <br>
+                                Canggu – Kab. Badung <br>
+                                Bali, 80361 
+                            </p>
+                            
+                        </div>
+                    
+                </div>
+                <div class="menuexpanded-blur">
+
+                </div>
+            </div>
+            
+        </div>
+
+        <section class="room">
+            <div class="room_header_text">
+                <h2>Rooms</h2>
+                <p>14 rooms across 5 styles, accommodating up to 30 guests.</p>
+
+                <h2>Our Suites</h2>
+                <p>With 14 rooms across different layouts, Oasis comfortably accommodates up to 30 staying guests, with
+                options suited to individuals, couples, and guests sharing a room.</p>
+                <p>Tucked just behind the energy of Canggu’s main street, Oasis offers the best of both worlds: a peaceful
+                private setting within walking distance of the beach, restaurants, cafés, and shops. Surrounded by a
+                beautiful Balinese temple and overlooking one of Canggu’s remaining rice fields, the property feels
+                quietly removed while keeping everything Canggu has to offer close by.</p>
+            </div>
+            <div class="container">
+                <div class="room__element room__element--bungalow room__element_n" >
+                    <div class="left left1 no-pad">
+                        <!-- <div class="picture-area picture-area1"></div> -->
+
+                        <div class="picture-area-carousel picture-area-carousel-bungalow">
+                            <div class="picture-area-carousel-element">
+                                <div><img src="../img/18.jpg" alt=""></div>
+                            </div>
+                            <div class="picture-area-carousel-element">
+                                <div><img src="../img/19.jpg" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right text-side">
+                        <h2>Bungalows</h2>
+
+                        <!-- <img class="room-picture" src="../img/room/bungalow-plane.png" alt="bungalow" class="plan"> -->
+                        <div class="small-carousel" id="small-carousel-bungalow">
+                            <!-- <div class="small-carousel-container small-carousel-container-1">
+                                <div class="small-carousel-element">
+                                    <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan">
+                                </div>
+                                <div class="small-carousel-element">
+                                    <img src="../img/room/OASIS_175_BUNGALOW 2.jpg" alt="">
+                                </div>
+                            </div> -->
+                            <div class="small-carousel">
+                                <div class="small-carousel-controls">
+                                    <svg class="small-carousel-controls-left small-carousel-controls-left-bungalow" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                    <svg class="small-carousel-controls-right  small-carousel-controls-right-bungalow" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="text">
+                            <h3>Spacious Private Sanctuary</h3>
+                            <p>A private pool front bungalow with direct access to the heart of Oasis.</p>
+                            <p>Maximum Occupancy: 2</p>
+                            <p>Suite Count: 4</p>
+                            <p>1 King Bed | ! En-suite Shower & Bath</p>
+                            <p>Tub | 1 Desk | 1 Mini-Fridge | Outdoor</p>
+                            <p>Net & Pool Deck</p>
+
+
+                            <div class="btn-container-gallery">
+                                <a href="#" class="btn-5">Inquire About Your Stay</a>
+
+                                <button 
+                                onclick="addgalleryphotos('king')" 
+                                class="btn-5 open-gallery" 
+                                id="open-gallery-bungalow">
+                                    Open Gallery
+                                </button>
+                            </div>
+                        </div>
+
+
+                        <p class="foot">SUITE COUNT: 4</p>
+                    </div>
+                </div>
+
+                <div class="room__element room__element--premiere-king room__element_n" >
+                    <div class="left text-side">
+                        <h2>Premiere King Suite</h2>
+
+                        <!-- <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan"> -->
+
+                        <div class="small-carousel" >
+                            <div class="small-carousel">
+                                <div class="small-carousel-controls">
+                                    <svg class="small-carousel-controls-left small-carousel-controls-left-premiere-king" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                    <svg class="small-carousel-controls-right  small-carousel-controls-right-premiere-king" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text">
+                            <h3>Spacious Private Sanctuary</h3>
+                            <p>A uniquely designed king suite overlooking the yoga shala and surrounding rice fields.</p>
+                            <p>Maximum Occupancy: 2</p>
+                            <p>Suite Count: 1</p>
+                            <p>1 King Bed | ! En-suite Shower & Bath</p>
+                            <p>Tub | 1 Desk | 1 Mini-Fridge | Outdoor</p>
+                            <p>Net & Pool Deck</p>
+                        </div>
+
+
+                        <p class="foot">SUITE COUNT: 1</p>      
+                    </div>
+                    <div class="right no-pad">
+                        <!-- <div class="picture-area"></div> -->
+                        <div class="picture-area-carousel picture-area-carousel-premiere-king">
+                            <div class="picture-area-carousel-element picture-area-carousel-element-first">
+                                <div><img src="../img/18.jpg" alt=""></div>
+                            </div>
+                            <div class="picture-area-carousel-element">
+                                <div><img src="../img/19.jpg" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room__element room__element--king room__element_n" >
+                    <div class="left no-pad">
+                        <!-- <div class="picture-area"></div> -->
+                        <div class="picture-area-carousel picture-area-carousel-king">
+                            <div class="picture-area-carousel-element">
+                                <div><img src="../img/18.jpg" alt=""></div>
+                            </div>
+                            <div class="picture-area-carousel-element">
+                                <div><img src="../img/19.jpg" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right text-side">
+                        <h2>King Suite</h2>
+
+                        <!-- <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan"> -->
+
+                        <div class="small-carousel" id="small-carousel-bungalow">
+                            <div class="small-carousel">
+                                <div class="small-carousel-controls">
+                                    <svg class="small-carousel-controls-left small-carousel-controls-left-king" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                    <svg class="small-carousel-controls-right  small-carousel-controls-right-king" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text">
+                            <h3>Simple, Refined Comfort</h3>
+                            <p>A private king suite designed for a restful stay, ideal for individuals or couples.</p>
+                            <p>Maximum Occupancy: 2</p>
+                            <p>Suite Count: 5</p>
+                            <p>1 King Bed | ! En-suite Shower | 1 Desk</p>
+                            <p>| 1 Mini-Fridge | Pool-side Terrace /</p>
+                            <p>Pool-View Balcony</p>
+                        </div>
+
+
+                        <p class="foot">SUITE COUNT: 5</p>
+                    </div>
+                </div>
+
+                <div class="room__element room__element--shared-suite room__element_n" >
+                    <div class="left text-side">
+                        <h2>Shared Suite</h2>
+
+                        <!-- <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan"> -->
+
+                        <div class="small-carousel" id="small-carousel-bungalow">
+                            <div class="small-carousel">
+                                <div class="small-carousel-controls">
+                                    <svg class="small-carousel-controls-left small-carousel-controls-left-shared-suite" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                    <svg class="small-carousel-controls-right  small-carousel-controls-right-shared-suite" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text">
+                            <h3>Share & Connect</h3>
+                            <p>A spacious suite with two single beds, designed for two guests sharing a room.</p>
+                            <p>Maximum Occupancy: 2</p>
+                            <p>Suite Count: 3</p>
+                            <p>2 Single Beds | 1 En-suite Shower | 1</p>
+                            <p>Desk | 1 Mini-Fridge | Pool-side Terrace</p>
+                            <p>/ Pool-View Balcony</p>
+                        </div>
+
+
+                        <p class="foot">SUITE COUNT: 3</p>      
+                    </div>
+                    <div class="right no-pad">
+                        <!-- <div class="picture-area"></div> -->
+                         <div class="picture-area-carousel picture-area-carousel-shared-suite">
+                            <!-- <div class="picture-area-carousel-element">
+                                <div><img src="../img/room/OASIS_286_HOTELQUAD.jpg" alt=""></div>
+                            </div> -->
+                            <div class="picture-area-carousel-element">
+                                <div><img src="../img/18.jpg" alt=""></div>
+                            </div>
+                            <div class="picture-area-carousel-element">
+                                <div><img src="../img/19.jpg" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room__element room__element--quad-suite room__element_n" >
+                    <div class="left no-pad">
+                        <!-- <div class="picture-area"></div> -->
+                        <video autoplay muted playsinline loop  id="" class="vide-area">
+                            <!-- <source src="../img/tennis.MOV" type="video/quicktime"> -->
+                            <source src="../img/quad-suite.mp4" type="video/mp4" id="">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="right text-side">
+                        <h2>Quad Suite</h2>
+
+                        <!-- <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan"> -->
+                        <div class="small-carousel" id="small-carousel-bungalow">
+                            <div class="small-carousel">
+                                <div class="small-carousel-controls">
+                                    <svg class="small-carousel-controls-left small-carousel-controls-left-quad-suite" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                    <svg class="small-carousel-controls-right  small-carousel-controls-right-quad-suite" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        
+                        <div class="text">
+                            <h3>Desgined for Group Sharing</h3>
+                            <p>A shared suite with four single bunk beds for up to four guests.</p>
+                            <p>Maximum Occupancy: 4</p>
+                            <p>Suite count: 1</p>
+                            <p>4 Single Beds | 1 En-suite Shower | 1</p>
+                            <p>Desk | 1 Mini-Fridge | Pool-View</p>
+                            <p>Balcony</p>
+                        </div>
+
+
+                        <p class="foot">SUITE COUNT: 1</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <footer class="site-footer1">
+            <div class="container">
+                <div class="extra">
+                    <div class="extra__element">
+                        <h3>Venue Location</h3>
+                        <p>
+                            Jl. Nelayan 30 B, Gang Pura Batur <br>
+                            Canggu – Kab. Badung <br>
+                            Bali, 80361 
+                        </p>
+                    </div>
+                    <div class="extra__element">
+                        <h3>Office Hours</h3>
+                        <p class="mb">
+                            Monday to Friday <br>
+                            9:00 am to 6:00 pm
+                        </p>
+                        <p>
+                            Saturday <br>
+                            9:00 am to 12:00 noon
+                        </p>
+                    </div>
+                    <div class="extra__element">
+                        <h3>Get In Touch</h3>
+                        <div class="extra__element_links">
+                            <a href="#">Email</a>
+                            <a href="#">Instagram</a>
+                        </div>
+                        <button class="inquire">
+                            Inquire Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+    
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.2/min/tiny-slider.js"></script>
+    <script>
+        var sliderbungalow = tns({
+            container: '.picture-area-carousel-bungalow',
+            items: 1,
+            controls: false,
+            nav: false,
+            responsive: {
+                // 640: {
+                //     items: 2
+                // }
+            }
+        })
+        $('.small-carousel-controls-left-bungalow').click(e=>{
+            sliderbungalow.goTo('prev')
+        })
+        $('.small-carousel-controls-right-bungalow').click(e=>{
+            sliderbungalow.goTo('next')
+        })
+
+        var sliderpremiereking = tns({
+            container: '.picture-area-carousel-premiere-king',
+            items: 1,
+            controls: false,
+            nav: false,
+            responsive: {
+                // 640: {
+                //     items: 2
+                // }
+            }
+        })
+        $('.small-carousel-controls-left-premiere-king').click(e=>{
+            sliderpremiereking.goTo('prev')
+        })
+        $('.small-carousel-controls-right-premiere-king').click(e=>{
+            sliderpremiereking.goTo('next')
+        })
+
+        var sliderpremiereking = tns({
+            container: '.picture-area-carousel-premiere-king',
+            items: 1,
+            controls: false,
+            nav: false,
+            responsive: {
+                // 640: {
+                //     items: 2
+                // }
+            }
+        })
+        $('.small-carousel-controls-left-premiere-king').click(e=>{
+            sliderpremiereking.goTo('prev')
+        })
+        $('.small-carousel-controls-right-premiere-king').click(e=>{
+            sliderpremiereking.goTo('next')
+        })
+
+        var sliderking = tns({
+            container: '.picture-area-carousel-king',
+            items: 1,
+            controls: false,
+            nav: false,
+            responsive: {
+                // 640: {
+                //     items: 2
+                // }
+            }
+        })
+        $('.small-carousel-controls-left-king').click(e=>{
+            sliderking.goTo('prev')
+        })
+        $('.small-carousel-controls-right-king').click(e=>{
+            sliderking.goTo('next')
+        })
+
+
+        var slidersharedsuite = tns({
+            container: '.picture-area-carousel-shared-suite',
+            items: 1,
+            controls: false,
+            nav: false,
+            responsive: {
+                // 640: {
+                //     items: 2
+                // }
+            }
+        })
+        $('.small-carousel-controls-left-shared-suite').click(e=>{
+            slidersharedsuite.goTo('prev')
+        })
+        $('.small-carousel-controls-right-shared-suite').click(e=>{
+            slidersharedsuite.goTo('next')
+        })
+
+
+        const options = {
+            root: null, // uses the viewport
+            threshold: 0.7 // triggers when 30% of the element is visible
+        };
+
+        const observerCallback = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                // Add your animation class
+                entry.target.classList.add('picture-animate');
+                // Optional: Stop observing after it animates once
+                observer.unobserve(entry.target);
+                }
+        });
+        };
+
+        const observer = new IntersectionObserver(observerCallback, options);
+
+        const targetElements = document.querySelectorAll('.room .no-pad');
+        targetElements.forEach(el => observer.observe(el));
+    </script>
+
+</body>

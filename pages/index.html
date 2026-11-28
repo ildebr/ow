@@ -28,88 +28,105 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
 <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.4/tiny-slider.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap" rel="stylesheet">
+
+
+
 </head>
 <body >
 
     
 
     <div id="scrollsmoother-container">
-
-        
-
         <div class="booking-initial">
 
         </div>
         
-        <nav class="site-nav">
+        <nav class="site-nav2">
             <div class="container">
-                <div class="sm"></div>
-                <div class="xl">
-                    <div class="left">
-                    </div>
-                    <div class="center">
-                        <!-- <img src="../img/logo.png" alt=""> -->
-                    </div>
-                    <div class="right">
-                        <div class="links"></div>
-                        <div class="site-nav-hero">
-                            <div class="site-nav--cta">
-                                <a href="#" class="cta">Booking</a>
-                            </div>
+                <div class="logo">
+                    <a href="/">
+                        <img src="../img/logoe.png" class="site-nav2-logo" alt="logo">
+                    </a>
+                </div>
+                <div id="menuToggle">
+                    <!--
+                    A fake / hidden checkbox is used as click reciever,
+                    so you can use the :checked selector on it.
+                    -->
+                    <!-- <input type="checkbox" id="menuCheckbox" /> -->
+                    
+                    <!--
+                    Some spans to act as a hamburger.
+                    
+                    They are acting like a real hamburger,
+                    not that McDonalds stuff.
+                    -->
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    
+                    <!--
+                    Too bad the menu has to be inside of the button
+                    but hey, it's pure CSS magic.
+                    -->
+                    <ul id="menu">
+                    <!-- 
+                    We can use a label here to close upon click (when doing same page navigation), this
+                    does require a slight bit of JS.
+                    -->
+                    <li>
+                        <a href="#">
+                        <label for="menuCheckbox" onclick="this.parentNode.click();">Home</label>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#about">
+                        <label for="menuCheckbox" onclick="this.parentNode.click();">About</label>
+                        </a>
+                    </li>
+                    
+                    <!-- These just close the menu -->
+                    <li><label for="menuCheckbox"><a>Info</a></label></li>
+                    <li><label for="menuCheckbox"><a>Contact</a></label></li>
+                    
+                    <!-- Or just use regular URLs -->
+                    <li>
+                        <a href="https://erikterwan.com/" target="_blank">Show me more</a>
+                    </li>
+                    </ul>
+                </div>
+                <div class="menuextended">
+                    <div class="menuheader menuheader-expand">
+                        <span>The Venue</span>
 
-                            <div id="menuToggle">
-                                <!--
-                                A fake / hidden checkbox is used as click reciever,
-                                so you can use the :checked selector on it.
-                                -->
-                                <!-- <input type="checkbox" id="menuCheckbox" /> -->
-                                
-                                <!--
-                                Some spans to act as a hamburger.
-                                
-                                They are acting like a real hamburger,
-                                not that McDonalds stuff.
-                                -->
-                                <span></span>
-                                <span></span>
-                                <span></span>
-                                
-                                <!--
-                                Too bad the menu has to be inside of the button
-                                but hey, it's pure CSS magic.
-                                -->
-                                <ul id="menu">
-                                <!-- 
-                                We can use a label here to close upon click (when doing same page navigation), this
-                                does require a slight bit of JS.
-                                -->
-                                <li>
-                                    <a href="#">
-                                    <label for="menuCheckbox" onclick="this.parentNode.click();">Home</label>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#about">
-                                    <label for="menuCheckbox" onclick="this.parentNode.click();">About</label>
-                                    </a>
-                                </li>
-                                
-                                <!-- These just close the menu -->
-                                <li><label for="menuCheckbox"><a>Info</a></label></li>
-                                <li><label for="menuCheckbox"><a>Contact</a></label></li>
-                                
-                                <!-- Or just use regular URLs -->
-                                <li>
-                                    <a href="https://erikterwan.com/" target="_blank">Show me more</a>
-                                </li>
-                                </ul>
-                            </div>
+                        <div class="menuheader-ext">
+                            <a href="#">Suites</a>
+                            <a href="#">Facilities</a>
+                            <a href="#">Support</a>
                         </div>
-                        
                     </div>
+                    <a href="#" class="menuheader">
+                        <span>Host Retreats & Gatherings</span>
+                    </a>
+                    <a href="#" class="menuheader">
+                        <span>Photoshoots</span>
+                    </a>
+                    <a href="#" class="menuheader">
+                        <span>About Us</span>
+                    </a>
+                    <a href="#" class="menuheader res">
+                        <span class="">Reservation</span>
+                    </a>
+                    <a href="#" class="menuheader booknow">
+                        <span class="">Book Now</span>
+                    </a>
                 </div>
             </div>
         </nav>
+
 
         <div class="menuexpanded">
             <div class="menuexpanded-hero">
@@ -149,7 +166,7 @@
                     <img src="../img/gallery/3.jpg" alt="gallery 1" class="photogallery-ele " id="photogallery-3">
                 </div>
                 <div class="content">
-                    <h2>WELCOME TO</h2>
+                    <!-- <h2>WELCOME TO</h2>
                     <img src="../img/oasisimg/1.png" alt="lande">
                     <h1>BALI RETREAT CENTER</h1>
 
@@ -159,8 +176,13 @@
                         <div class="line"></div>
                     </div>
 
+                     -->
+                    <h2>
+                        A PRIVATE RETREAT VENUE IN CANGGU, DESIGNED FOR MEANINGFUL GROUP
+EXPERIENCES.
+                    </h2>
                     <div class="btn-container">
-                        <button>LEARN MORE</button>
+                        <button class="btn-scroll" data-element="morethanvenue">LEARN MORE</button>
                         <button>INQUIRE</button>
                     </div>
                 </div>
@@ -197,6 +219,389 @@
             </div>
         </main>
 
+        <section class="experienceremember" id="morethanvenue">
+            <div class="container">
+                <p class="b">More Than a Venue</p>
+                <h2>It’s the Experience Your Guests Will Remember</h2>
+                <!-- <p>From morning workouts and yoga sessions to shared meals and recovery experiences, Oasis is
+                designed to bring people together in a meaningful way.</p>
+                <p>Create a retreat that combines movement, relaxation, connection, and premium hospitality in
+                one private setting.
+                </p> -->
+                <p>Designed for more than simply staying together, Oasis is a place to move, connect, celebrate, and
+unwind. Exceptional facilities and private spaces create the setting for retreats, gatherings, and group
+stays. Thoughtful hospitality brings it all together, with our team taking care of the details before you
+arrive and throughout your stay.</p>
+            </div>
+        </section>
+
+        <section class="whyus">
+            <div class="container">
+                <h2>Why choose Oasis?</h2>
+
+
+                <div class="why-container">
+                    <div class="why-element">
+                        
+                        <img src="../img/why/location-pin-alt-svgrepo-com.svg" class="top-img" alt="">
+                        <h3>PRIVATE & EXCLUSIVE</h3>
+                        <p>Enjoy complete privacy with exclusive access to the entire property for your group.</p>
+                        <img src="../img/whyo/_BRD6940.jpg" class="why-element-bg" alt="">
+
+                        <div class="inquiry-c">
+                            <a href="">
+                                <span>INQUIRY</span>
+                                <svg class="small-carousel-controls-right  small-carousel-controls-right-bungalow" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="why-element">
+                        <img src="../img/why/gym-svgrepo-com.svg" alt="">
+                        <h3>EVERYTHING IN ONE PLACE </h3>
+                        <p>An exceptionally complete range of facilities, all within one private venue. From a full gym equipped for
+                        strength, functional and CrossFit style training to a bamboo yoga shala, pool, sauna, ice bath, recovery
+                        spaces, dining, and more.</p>
+                        <img src="../img/whyo/OASIS_19_RESTO.jpg" class="why-element-bg" alt="">
+                        <div class="inquiry-c">
+                            <a href="">
+                                <span>INQUIRY</span>
+                                <svg class="small-carousel-controls-right  small-carousel-controls-right-bungalow" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="why-element">
+                        <img src="../img/why/bamboo-1-svgrepo-com.svg" alt="">
+                        <h3>
+                            DESIGNED FOR GROUP EXPERIENCES
+                        </h3>
+                        <p>Every part of Oasis is intentionally designed around bringing people together, with spaces to stay, move,
+                            dine, gather, celebrate, and unwind as a group.
+                        </p>
+                        <img src="../img/whyo/OASIS_207_BUNGALOW.jpg" class="why-element-bg" alt="">
+                        <div class="inquiry-c">
+                            <a href="">
+                                <span>INQUIRY</span>
+                                <svg class="small-carousel-controls-right  small-carousel-controls-right-bungalow" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="why-element why-element4">
+                        <img src="../img/why/eco-ecology-island-svgrepo-com.svg" alt="">
+                        <h3>
+                            THOUGHTFUL HOSPITALITY
+                        </h3>
+                        <p>Thoughtful hospitality begins long before you arrive. From the smallest details to the moments that
+                        matter, our team is there to make your time at Oasis feel effortless and beautifully cared for.</p>
+                        <img src="../img/whyo/OASIS_224_BUNGALOW.jpg" class="why-element-bg" alt="">
+                        <div class="inquiry-c">
+                            <a href="">
+                                <span>INQUIRY</span>
+                                <svg class="small-carousel-controls-right  small-carousel-controls-right-bungalow" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="private">
+            
+                <h2>A RETREAT CENTER DESIGNED AROUND THE ENTIRE EXPERIENCE</h2>
+
+                
+            <!-- <div class="fullwpic" id="fullwpic1">
+
+            
+
+            </div> -->
+
+            <div class="slideshow-track" id="track">
+                <div class="slideshow-horizontal">
+                    <div class="private-carousel2">
+                        <div class="private-carousel2-content">
+                            <div class="private-carousel2-element">
+                                <img src="../img/DJI_0376.jpg" alt="">
+                            </div>
+                            <div class="private-carousel2-element">
+                                <img src="../img/DSCF7600.jpg" alt="">
+                            </div>
+                            <div class="private-carousel2-element">
+                                <img src="../img/gallery/DSCF7560.jpg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="private-carousel2">
+                        <div class="private-carousel2-content">
+                            <div class="private-carousel2-element">
+                                <img src="../img/DJI_0376.jpg" alt="">
+                            </div>
+                            <div class="private-carousel2-element">
+                                <img src="../img/DSCF7600.jpg" alt="">
+                            </div>
+                            <div class="private-carousel2-element">
+                                <img src="../img/gallery/DSCF7560.jpg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <script>
+                const track = document.getElementById('track');
+                const children = Array.from(track.children);
+                // Clone and append for seamless loop
+                children.forEach(child => {
+                track.appendChild(child.cloneNode(true));
+                });
+            </script>
+
+            
+
+            <!-- <div class="private-carousel">
+                <div class="private-carousel-content">
+                    <div class="private-carousel-element">
+                        <img src="../img/DJI_0376.jpg" alt="">
+                    </div>
+                    <div class="private-carousel-element">
+                        <img src="../img/DSCF7600.jpg" alt="">
+                    </div>
+                    <div class="private-carousel-element">
+                        <img src="../img/gallery/DSCF7560.jpg" alt="">
+                    </div>
+                </div>
+            </div> -->
+            <!-- <p>A fully staffed private venue offering exclusive use, with a rare breadth of in-house amenities designed to support every
+            aspect of your stay. From a dedicated yoga shala and full fitness centre for strength training and HYROX-style workouts, to
+            a private cinema and pool, each space is thoughtfully integrated to create a seamless, all-in-one experience for multi-night
+            stays and privately hosted gatherings.
+            </p> -->
+
+            <p>
+                14 suites, exceptional facilities, and spaces designed to be experienced together, all within one private property.
+                Accommodating up to 30 staying guests, Oasis offers the privacy and ease of having your entire
+                experience in one place.
+            </p>
+        </div>
+
+        <section class="services2">
+            <div class="container">
+                <div class="left">
+                    <div>
+                        <!-- <h2>Designed for Retreat Hosts Who Want to Create Something Exceptional</h2> -->
+                         <h2>EVERYTHING YOU NEED, IN ONE PLACE</h2>
+                    </div>
+                    <p>Oasis brings together thoughtfully designed accommodation, extensive facilities, and dedicated
+                        hospitality support, creating one complete private setting for retreats, gatherings, and group stays.</p>
+
+                    <ul>
+                        <li class="gallery" id="gallery-fitness">
+                            <a href="#">
+                                <span>Explore Suites</span>
+                                <svg width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                            </a>
+                        </li>
+                        <li class="gallery" id="gallery-yoga">
+                            <a href="#">
+                                <span>Explore Facilities</span>
+                                <svg width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                            </a>
+                        </li>
+                        <li class="gallery" id="gallery-wellness">
+                            <a href="#">
+                                <span>Discover Our Support</span>
+                            <svg width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                            </a>
+                        </li>
+                        <li class="gallery" id="gallery-wellness">
+                            <a href="#">
+                                <span>Inquiry</span>
+                            <svg width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                            </a>
+                        </li>
+                        <!-- <li class="gallery" id="gallery-business">
+                            <span>Business / mastermind retreats</span>
+                            <svg width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                        </li> -->
+                    </ul>
+
+                    <!-- <button>Inquiry</button> -->
+
+                    <!-- <p>Whether it’s your first retreat or your tenth, Oasis provides the space and support to deliver an
+    unforgettable experience.</p> -->
+                </div>
+                <div class="right">
+                    <img src="../img/gallery/1.jpg" class="gallery-img active" id="gallery-fitness" alt="fitness">
+                    <img src="../img/gallery/2.jpg" class="gallery-img" id="gallery-yoga" alt="fitness">
+                    <img src="../img/gallery/3.jpg" class="gallery-img" id="gallery-wellness" alt="fitness">
+                    <img src="../img/experience/1.webp" class="gallery-img" id="gallery-business" alt="fitness">
+                </div>
+            </div>
+        </section>
+
+        
+
+        <section class="review">
+            <div class="container">
+                <div class="left">
+                    <div class="left-container">
+                        <!-- <h2>A Venue Built for Retreats, Not Repurposed for Them </h2> -->
+                         <h2>
+                            A VENUE DESIGNED WITH THE WHOLE EXPERIENCE IN MIND
+                         </h2>
+                        <p>Trusted by 100+ retreat hposts since 2021</p>
+                        <p>Over X retreats hosted</p>
+                        <p>Rated 5 stars by retreat leaders</p>
+                    </div>
+                </div>
+
+
+
+                <div class="right">
+                    <div class="review__container">
+                        <div class="review__element" id="review__element1">
+                            <div class="review__stars">
+
+                            </div>
+                            <div class="review__text">
+                                <p>This retreat was exactly what I needed to unplug and recharge. From the moment I arrived, the peaceful atmosphere and beautiful surroundings made it easy to slow down and breathe.</p>
+                            </div>
+                            <div class="review__footer">
+                                <div class="review__photo">
+                                    <img src="../img/ai-generated-portrait-of-a-young-man-no-facial-expression-facing-the-camera-isolated-white-background-ai-generative-photo.jpg" alt="">
+                                </div>
+                                <div class="review__byline-cont">
+                                    <p class="review__byline"><strong>Cherish L</strong></p>
+                                    <p class="review__site">Singapore</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review__element" id="review__element1" style="transition-delay: .2s;">
+                            <div class="review__stars">
+
+                            </div>
+                            <div class="review__text">
+                                <p>This retreat was exactly what I needed to unplug and recharge. From the moment I arrived, the peaceful atmosphere and beautiful surroundings made it easy to slow down and breathe.</p>
+                            </div>
+                            <div class="review__footer">
+                                <div class="review__photo">
+                                    <img src="../img/ai-generated-portrait-of-a-young-man-no-facial-expression-facing-the-camera-isolated-white-background-ai-generative-photo.jpg" alt="">
+                                </div>
+                                <div class="review__byline-cont">
+                                    <p class="review__byline"><strong>Cherish L</strong></p>
+                                    <p class="review__site">Singapore</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review__container">
+                        <div class="review__element" id="review__element1" style="transition-delay: .3s;">
+                            <div class="review__stars">
+
+                            </div>
+                            <div class="review__text">
+                                <p>This retreat was exactly what I needed to unplug and recharge. From the moment I arrived, the peaceful atmosphere and beautiful surroundings made it easy to slow down and breathe.</p>
+                            </div>
+                            <div class="review__footer">
+                                <div class="review__photo">
+                                    <img src="../img/ai-generated-portrait-of-a-young-man-no-facial-expression-facing-the-camera-isolated-white-background-ai-generative-photo.jpg" alt="">
+                                </div>
+                                <div class="review__byline-cont">
+                                    <p class="review__byline"><strong>Cherish L</strong></p>
+                                    <p class="review__site">Singapore</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review__element" id="review__element1">
+                            <div class="review__stars">
+
+                            </div>
+                            <div class="review__text">
+                                <p>This retreat was exactly what I needed to unplug and recharge. From the moment I arrived, the peaceful atmosphere and beautiful surroundings made it easy to slow down and breathe.</p>
+                            </div>
+                            <div class="review__footer">
+                                <div class="review__photo">
+                                    <img src="../img/ai-generated-portrait-of-a-young-man-no-facial-expression-facing-the-camera-isolated-white-background-ai-generative-photo.jpg" alt="">
+                                </div>
+                                <div class="review__byline-cont">
+                                    <p class="review__byline"><strong>Cherish L</strong></p>
+                                    <p class="review__site">Singapore</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="services4">
+            <div class="container">
+                <div class="container">
+                    <h2>
+                        More Ways To Experience Oasis
+                    </h2>
+                    <p class="title-p">
+                        Beyond retreats, Oasis can also be booked as a private venue for groups looking to stay, gather, and
+                        experience Bali together.
+                    </p>
+                    <div class="services4_cont">
+                        <div class="services4_element">
+                            <div class="services4_hero">
+                                <img src="../img/OASIS_100_GAME.jpg" alt="">
+                                <div class="services4_text">
+                                    <h4>Company Outings</h4>
+                                    <p>High-intensity workouts, daily boot camps, and tailored nutrition to boost strength and physical conditioning.</p>
+                                    <a class="book" href="#">Book</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="services4_element">
+                            <div class="services4_hero">
+                                <img src="../img/gallery/OASIS_38_YOGA.jpg" alt="">
+                                <div class="services4_text">
+                                    <h4>Family & Group Stays</h4>
+                                    <p>Daily physical postures (asanas), breathwork, and meditation set in nature to restore balance and flexibility.</p>
+                                    <a class="book" href="#">Book</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="services4_element services4_element-full">
+                            <div class="services4_hero">
+                                <img src="../img/DSCF7600.jpg" alt="">
+                                <div class="services4_text">
+                                    <h4>Private Gatherings</h4>
+                                    <p>Holistically focused on emotional reset, stress relief, spa treatments, and nervous system recovery.</p>
+                                    <a class="book" href="#">Book</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- <div class="services4_element">
+                            <div class="services4_hero">
+                                <img src="../img/DJI_0376.jpg" alt="">
+                                <div class="services4_text">
+                                    <h4>Business / mastermind retreats</h4>
+                                    <p>High-level networking, strategic workshops, and executive goal-setting designed to scale businesses.</p>
+                                    <a class="book" href="#">Book</a>
+                                </div>
+                            </div>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="prev">
+
+            <div class="bg"></div>
+            <h3>PLANNING A RETREAT OR PRIVATE STAY?</h3>
+            <!-- <p>BALI RETREAT CENTER</p> -->
+            <p>
+                Tell us about your group, preferred dates, and what you are planning. Our team will get back to you with
+                availability and the next steps.
+            </p>
+            <a href="#" class="btn-5">Send an inquiry</a>
+        </section>
+
+
         <section class="experienceremember">
             <div class="container">
                 <h2>Private Retreat Venue in Bali, Designed for Retreat Hosts</h2>
@@ -207,6 +612,247 @@
                     <div class="btn-container-hero">
                         <button>INQUIRE NOW</button>
                         <button>VENUE DETAILS</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="room">
+            <div class="room_header_text">
+                <h2>Rooms</h2>
+                <p>14 rooms across 5 styles, accommodating up to 30 guests.</p>
+
+                <h2>Our Suites</h2>
+                <p>With 14 rooms across different layouts, Oasis comfortably accommodates up to 30 staying guests, with
+                options suited to individuals, couples, and guests sharing a room.</p>
+                <p>Tucked just behind the energy of Canggu’s main street, Oasis offers the best of both worlds: a peaceful
+                private setting within walking distance of the beach, restaurants, cafés, and shops. Surrounded by a
+                beautiful Balinese temple and overlooking one of Canggu’s remaining rice fields, the property feels
+                quietly removed while keeping everything Canggu has to offer close by.</p>
+            </div>
+            <div class="container">
+                <div class="room__element room__element--bungalow room__element_n" >
+                    <div class="left left1 no-pad">
+                        <!-- <div class="picture-area picture-area1"></div> -->
+
+                        <div class="picture-area-carousel picture-area-carousel-bungalow">
+                            <div class="picture-area-carousel-element">
+                                <div><img src="../img/18.jpg" alt=""></div>
+                            </div>
+                            <div class="picture-area-carousel-element">
+                                <div><img src="../img/19.jpg" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right text-side">
+                        <h2>Bungalows</h2>
+
+                        <!-- <img class="room-picture" src="../img/room/bungalow-plane.png" alt="bungalow" class="plan"> -->
+                        <div class="small-carousel" id="small-carousel-bungalow">
+                            <!-- <div class="small-carousel-container small-carousel-container-1">
+                                <div class="small-carousel-element">
+                                    <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan">
+                                </div>
+                                <div class="small-carousel-element">
+                                    <img src="../img/room/OASIS_175_BUNGALOW 2.jpg" alt="">
+                                </div>
+                            </div> -->
+                            <div class="small-carousel">
+                                <div class="small-carousel-controls">
+                                    <svg class="small-carousel-controls-left small-carousel-controls-left-bungalow" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                    <svg class="small-carousel-controls-right  small-carousel-controls-right-bungalow" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="text">
+                            <h3>Spacious Private Sanctuary</h3>
+                            <p>A private pool front bungalow with direct access to the heart of Oasis.</p>
+                            <p>Maximum Occupancy: 2</p>
+                            <p>Suite Count: 4</p>
+                            <p>1 King Bed | ! En-suite Shower & Bath</p>
+                            <p>Tub | 1 Desk | 1 Mini-Fridge | Outdoor</p>
+                            <p>Net & Pool Deck</p>
+
+
+                            <div class="btn-container-gallery">
+                                <a href="#" class="btn-5">Inquire About Your Stay</a>
+
+                                <button 
+                                onclick="addgalleryphotos('king')" 
+                                class="btn-5 open-gallery" 
+                                id="open-gallery-bungalow">
+                                    Open Gallery
+                                </button>
+                            </div>
+                        </div>
+
+
+                        <p class="foot">SUITE COUNT: 4</p>
+                    </div>
+                </div>
+
+                <div class="room__element room__element--premiere-king room__element_n" >
+                    <div class="left text-side">
+                        <h2>Premiere King Suite</h2>
+
+                        <!-- <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan"> -->
+
+                        <div class="small-carousel" >
+                            <div class="small-carousel">
+                                <div class="small-carousel-controls">
+                                    <svg class="small-carousel-controls-left small-carousel-controls-left-premiere-king" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                    <svg class="small-carousel-controls-right  small-carousel-controls-right-premiere-king" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text">
+                            <h3>Spacious Private Sanctuary</h3>
+                            <p>A uniquely designed king suite overlooking the yoga shala and surrounding rice fields.</p>
+                            <p>Maximum Occupancy: 2</p>
+                            <p>Suite Count: 1</p>
+                            <p>1 King Bed | ! En-suite Shower & Bath</p>
+                            <p>Tub | 1 Desk | 1 Mini-Fridge | Outdoor</p>
+                            <p>Net & Pool Deck</p>
+                        </div>
+
+
+                        <p class="foot">SUITE COUNT: 1</p>      
+                    </div>
+                    <div class="right no-pad">
+                        <!-- <div class="picture-area"></div> -->
+                        <div class="picture-area-carousel picture-area-carousel-premiere-king">
+                            <div class="picture-area-carousel-element">
+                                <div><img src="../img/18.jpg" alt=""></div>
+                            </div>
+                            <div class="picture-area-carousel-element">
+                                <div><img src="../img/19.jpg" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room__element room__element--king room__element_n" >
+                    <div class="left no-pad">
+                        <!-- <div class="picture-area"></div> -->
+                        <div class="picture-area-carousel picture-area-carousel-king">
+                            <div class="picture-area-carousel-element">
+                                <div><img src="../img/18.jpg" alt=""></div>
+                            </div>
+                            <div class="picture-area-carousel-element">
+                                <div><img src="../img/19.jpg" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right text-side">
+                        <h2>King Suite</h2>
+
+                        <!-- <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan"> -->
+
+                        <div class="small-carousel" id="small-carousel-bungalow">
+                            <div class="small-carousel">
+                                <div class="small-carousel-controls">
+                                    <svg class="small-carousel-controls-left small-carousel-controls-left-king" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                    <svg class="small-carousel-controls-right  small-carousel-controls-right-king" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text">
+                            <h3>Simple, Refined Comfort</h3>
+                            <p>A private king suite designed for a restful stay, ideal for individuals or couples.</p>
+                            <p>Maximum Occupancy: 2</p>
+                            <p>Suite Count: 5</p>
+                            <p>1 King Bed | ! En-suite Shower | 1 Desk</p>
+                            <p>| 1 Mini-Fridge | Pool-side Terrace /</p>
+                            <p>Pool-View Balcony</p>
+                        </div>
+
+
+                        <p class="foot">SUITE COUNT: 5</p>
+                    </div>
+                </div>
+
+                <div class="room__element room__element--shared-suite room__element_n" >
+                    <div class="left text-side">
+                        <h2>Shared Suite</h2>
+
+                        <!-- <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan"> -->
+
+                        <div class="small-carousel" id="small-carousel-bungalow">
+                            <div class="small-carousel">
+                                <div class="small-carousel-controls">
+                                    <svg class="small-carousel-controls-left small-carousel-controls-left-shared-suite" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                    <svg class="small-carousel-controls-right  small-carousel-controls-right-shared-suite" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text">
+                            <h3>Share & Connect</h3>
+                            <p>A spacious suite with two single beds, designed for two guests sharing a room.</p>
+                            <p>Maximum Occupancy: 2</p>
+                            <p>Suite Count: 3</p>
+                            <p>2 Single Beds | 1 En-suite Shower | 1</p>
+                            <p>Desk | 1 Mini-Fridge | Pool-side Terrace</p>
+                            <p>/ Pool-View Balcony</p>
+                        </div>
+
+
+                        <p class="foot">SUITE COUNT: 3</p>      
+                    </div>
+                    <div class="right no-pad">
+                        <!-- <div class="picture-area"></div> -->
+                         <div class="picture-area-carousel picture-area-carousel-shared-suite">
+                            <!-- <div class="picture-area-carousel-element">
+                                <div><img src="../img/room/OASIS_286_HOTELQUAD.jpg" alt=""></div>
+                            </div> -->
+                            <div class="picture-area-carousel-element">
+                                <div><img src="../img/18.jpg" alt=""></div>
+                            </div>
+                            <div class="picture-area-carousel-element">
+                                <div><img src="../img/19.jpg" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room__element room__element--quad-suite room__element_n" >
+                    <div class="left no-pad">
+                        <!-- <div class="picture-area"></div> -->
+                        <video autoplay muted playsinline loop  id="" class="vide-area">
+                            <!-- <source src="../img/tennis.MOV" type="video/quicktime"> -->
+                            <source src="../img/quad-suite.mp4" type="video/mp4" id="">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="right text-side">
+                        <h2>Quad Suite</h2>
+
+                        <!-- <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan"> -->
+                        <div class="small-carousel" id="small-carousel-bungalow">
+                            <div class="small-carousel">
+                                <div class="small-carousel-controls">
+                                    <svg class="small-carousel-controls-left small-carousel-controls-left-quad-suite" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                    <svg class="small-carousel-controls-right  small-carousel-controls-right-quad-suite" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        
+                        <div class="text">
+                            <h3>Desgined for Group Sharing</h3>
+                            <p>A shared suite with four single bunk beds for up to four guests.</p>
+                            <p>Maximum Occupancy: 4</p>
+                            <p>Suite count: 1</p>
+                            <p>4 Single Beds | 1 En-suite Shower | 1</p>
+                            <p>Desk | 1 Mini-Fridge | Pool-View</p>
+                            <p>Balcony</p>
+                        </div>
+
+
+                        <p class="foot">SUITE COUNT: 1</p>
                     </div>
                 </div>
             </div>
@@ -331,146 +977,21 @@
             </div>
         </section>
 
-        <section class="whyus">
-            <div class="container">
-                <h2>Why choose Oasis?</h2>
+        
 
 
-                <div class="why-container">
-                    <div class="why-element">
-                        <img src="../img/why/location-pin-alt-svgrepo-com.svg" alt="">
-                        <h3>Private, Full Venue Rental </h3>
-                        <p>Enjoy complete privacy with exclusive access to the entire property for your group.</p>
-                    </div>
-                    <div class="why-element">
-                        <img src="../img/why/gym-svgrepo-com.svg" alt="">
-                        <h3>On-Site Gym </h3>
-                        <p>A fully equipped private gym, a rare feature among retreat venues in Bali</p>
-                    </div>
-                    <div class="why-element">
-                        <img src="../img/why/bamboo-1-svgrepo-com.svg" alt="">
-                        <h3>
-                            Bamboo Yoga Shala
-                        </h3>
-                        <p>An elevated space overlooking lush rice fields, designed for movement and connection.</p>
-                    </div>
-                    <div class="why-element">
-                        <img src="../img/why/eco-ecology-island-svgrepo-com.svg" alt="">
-                        <h3>
-                            Designed for Retreat Hosts
-                        </h3>
-                        <p>Every detail of Oasis is built to support retreat leaders and create a seamless experience.</p>
-                    </div>
-                </div>
-            </div>
+        
+
+
+        <section class="private">
+
         </section>
 
+        
 
-        <section class="review">
-            <div class="container">
-                <div class="left">
-                    <div class="left-container">
-                        <h2>A Venue Built for Retreats, Not Repurposed for Them </h2>
-                        <p>Trusted by 100+ retreat hposts since 2021</p>
-                        <p>Over X retreats hosted</p>
-                        <p>Rated 5 stars by retreat leaders</p>
-                    </div>
-                </div>
+        
 
-
-
-                <div class="right">
-                    <div class="review__container">
-                        <div class="review__element" id="review__element1">
-                            <div class="review__stars">
-
-                            </div>
-                            <div class="review__text">
-                                <p>This retreat was exactly what I needed to unplug and recharge. From the moment I arrived, the peaceful atmosphere and beautiful surroundings made it easy to slow down and breathe.</p>
-                            </div>
-                            <div class="review__footer">
-                                <div class="review__photo">
-                                    <img src="../img/ai-generated-portrait-of-a-young-man-no-facial-expression-facing-the-camera-isolated-white-background-ai-generative-photo.jpg" alt="">
-                                </div>
-                                <div class="review__byline-cont">
-                                    <p class="review__byline"><strong>Cherish L</strong></p>
-                                    <p class="review__site">Singapore</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="review__element" id="review__element1" style="transition-delay: .2s;">
-                            <div class="review__stars">
-
-                            </div>
-                            <div class="review__text">
-                                <p>This retreat was exactly what I needed to unplug and recharge. From the moment I arrived, the peaceful atmosphere and beautiful surroundings made it easy to slow down and breathe.</p>
-                            </div>
-                            <div class="review__footer">
-                                <div class="review__photo">
-                                    <img src="../img/ai-generated-portrait-of-a-young-man-no-facial-expression-facing-the-camera-isolated-white-background-ai-generative-photo.jpg" alt="">
-                                </div>
-                                <div class="review__byline-cont">
-                                    <p class="review__byline"><strong>Cherish L</strong></p>
-                                    <p class="review__site">Singapore</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="review__container">
-                        <div class="review__element" id="review__element1" style="transition-delay: .3s;">
-                            <div class="review__stars">
-
-                            </div>
-                            <div class="review__text">
-                                <p>This retreat was exactly what I needed to unplug and recharge. From the moment I arrived, the peaceful atmosphere and beautiful surroundings made it easy to slow down and breathe.</p>
-                            </div>
-                            <div class="review__footer">
-                                <div class="review__photo">
-                                    <img src="../img/ai-generated-portrait-of-a-young-man-no-facial-expression-facing-the-camera-isolated-white-background-ai-generative-photo.jpg" alt="">
-                                </div>
-                                <div class="review__byline-cont">
-                                    <p class="review__byline"><strong>Cherish L</strong></p>
-                                    <p class="review__site">Singapore</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="review__element" id="review__element1">
-                            <div class="review__stars">
-
-                            </div>
-                            <div class="review__text">
-                                <p>This retreat was exactly what I needed to unplug and recharge. From the moment I arrived, the peaceful atmosphere and beautiful surroundings made it easy to slow down and breathe.</p>
-                            </div>
-                            <div class="review__footer">
-                                <div class="review__photo">
-                                    <img src="../img/ai-generated-portrait-of-a-young-man-no-facial-expression-facing-the-camera-isolated-white-background-ai-generative-photo.jpg" alt="">
-                                </div>
-                                <div class="review__byline-cont">
-                                    <p class="review__byline"><strong>Cherish L</strong></p>
-                                    <p class="review__site">Singapore</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <div class="private">
-            
-                <h2>Private 14-Room Venue
-in The Heart of Canggu</h2>
-
-                
-            <div class="fullwpic" id="fullwpic1">
-
-            </div>
-            <p>A fully staffed private venue offering exclusive use, with a rare breadth of in-house amenities designed to support every
-aspect of your stay. From a dedicated yoga shala and full fitness centre for strength training and HYROX-style workouts, to
-a private cinema and pool, each space is thoughtfully integrated to create a seamless, all-in-one experience for multi-night
-stays and privately hosted gatherings.
-</p>
-        </div>
+        
 
         <section class="services">
             <div class="container">
@@ -609,67 +1130,21 @@ stays and privately hosted gatherings.
             </div>
         </div>
 
-        <section class="services2">
-            <div class="container">
-                <div class="left">
-                    <div>
-                        <h2>Designed for Retreat Hosts Who Want to Create Something Exceptional</h2>
-                    </div>
-                    <p>Whether it’s your first retreat or your tenth, Oasis provides the space and support to deliver an
-    unforgettable experience.</p>
-                    <p>Oasis is ideal for:</p>
+        
 
-                    <ul>
-                        <li class="gallery" id="gallery-fitness">
-                            <span>Fitness Retreats</span>
-                            <svg width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
-                        </li>
-                        <li class="gallery" id="gallery-yoga">
-                            <span>Yoga Retreats</span>
-                            <svg width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
-                        </li>
-                        <li class="gallery" id="gallery-wellness">
-                            <span>Wellness / self-love retreats</span>
-                            <svg width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
-                        </li>
-                        <li class="gallery" id="gallery-business">
-                            <span>Business / mastermind retreats</span>
-                            <svg width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
-                        </li>
-                    </ul>
-
-                    <!-- <p>Whether it’s your first retreat or your tenth, Oasis provides the space and support to deliver an
-    unforgettable experience.</p> -->
-                </div>
-                <div class="right">
-                    <img src="../img/gallery/1.jpg" class="gallery-img active" id="gallery-fitness" alt="fitness">
-                    <img src="../img/gallery/2.jpg" class="gallery-img" id="gallery-yoga" alt="fitness">
-                    <img src="../img/gallery/3.jpg" class="gallery-img" id="gallery-wellness" alt="fitness">
-                    <img src="../img/experience/1.webp" class="gallery-img" id="gallery-business" alt="fitness">
-                    <!-- <div class="ele">
-                        Fitness Retreats
-                    </div>
-                    <div class="ele">
-                        Fitness Retreats
-                    </div>
-                    <div class="ele">
-                        Fitness Retreats
-                    </div>
-                    <div class="ele">
-                        Fitness Retreats
-                    </div> -->
-                    
-
-                </div>
-            </div>
-        </section>
+        <div class="private">
+            <h2>More Ways To Experience Oasis</h2>
+            <div class="fullwpic"></div>
+            <p>Beyond retreats, Oasis can also be booked as a private venue for groups looking to stay, gather, and
+experience Bali together.</p>
+        </div>
 
 
         
 
 
 
-        <section class="faq">
+        <!-- <section class="faq">
             <div class="container">
                 <h2>FAQ</h2>
                 <div class="faq__container">
@@ -736,10 +1211,10 @@ stays and privately hosted gatherings.
                     
                 </div>
             </div>
-        </section>
+        </section> -->
 
 
-        <section class="amenities">
+        <!-- <section class="amenities">
             <div class="container">
 
                 <div class="amenity__container">
@@ -837,156 +1312,60 @@ stays and privately hosted gatherings.
                     
                 </div>
             </div>
-        </section>
+        </section> -->
 
-        <section class="experienceremember">
-            <div class="container">
-                <p class="b">More Than a Venue</p>
-                <h2>It’s the Experience Your Guests Will Remember</h2>
-                <p>From morning workouts and yoga sessions to shared meals and recovery experiences, Oasis is
-                designed to bring people together in a meaningful way.</p>
-                <p>Create a retreat that combines movement, relaxation, connection, and premium hospitality in
-                one private setting.
-                </p>
-            </div>
-        </section>
+        
 
 
-        <section class="room">
-            <div class="room_header_text">
-                <h2>Rooms</h2>
-                <p>14 rooms across 5 styles, accommodating up to 30 guests.</p>
-            </div>
-            <div class="container">
-                <div class="room__element room__element--bungalow room__element_n" >
-                    <div class="left left1 no-pad">
-                        <div class="picture-area picture-area1"></div>
-                    </div>
-                    <div class="right text-side">
-                        <h2>Bungalows</h2>
-
-                        <img class="room-picture" src="../img/room/bungalow-plane.png" alt="bungalow" class="plan">
-                        <div class="small-carousel" id="small-carousel-bungalow">
-                            <div class="small-carousel-container small-carousel-container-1">
-                                <div class="small-carousel-element">
-                                    <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan">
-                                </div>
-                                <div class="small-carousel-element">
-                                    <img src="../img/room/OASIS_175_BUNGALOW 2.jpg" alt="">
-                                </div>
-                            </div>
-                            <div class="small-carousel">
-                                <div class="small-carousel-controls">
-                                    <svg class="small-carousel-controls-left small-carousel-controls-left-bungalow" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
-                                    <svg class="small-carousel-controls-right  small-carousel-controls-right-bungalow" width="800px" height="800px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Color" xmlns="http://www.w3.org/2000/svg" class="icon flat-color"><path id="primary" d="M21.71,11.29l-3-3a1,1,0,0,0-1.42,1.42L18.59,11H3a1,1,0,0,0,0,2H18.59l-1.3,1.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l3-3A1,1,0,0,0,21.71,11.29Z"></path></svg>
-                                </div>
-                            </div>
-                        </div>
-
-
-                        <div class="text">
-                            <h3>Spacious Private Sanctuary</h3>
-                            <p>1 King Bed | ! En-suite Shower & Bath</p>
-                            <p>Tub | 1 Desk | 1 Mini-Fridge | Outdoor</p>
-                            <p>Net & Pool Deck</p>
-                        </div>
-
-
-                        <p class="foot">SUITE COUNT: 4</p>
-                    </div>
-                </div>
-
-                <div class="room__element room__element--premiere-king" >
-                    <div class="left text-side">
-                        <h2>Bungalows</h2>
-
-                        <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan">
-
-                        <div class="text">
-                            <h3>Spacious Private Sanctuary</h3>
-                            <p>1 King Bed | ! En-suite Shower & Bath</p>
-                            <p>Tub | 1 Desk | 1 Mini-Fridge | Outdoor</p>
-                            <p>Net & Pool Deck</p>
-                        </div>
-
-
-                        <p class="foot">SUITE COUNT: 1</p>      
-                    </div>
-                    <div class="right no-pad">
-                        <div class="picture-area"></div>
-                    </div>
-                </div>
-
-                <div class="room__element room__element--king" >
-                    <div class="left no-pad">
-                        <div class="picture-area"></div>
-                    </div>
-                    <div class="right text-side">
-                        <h2>King Suite</h2>
-
-                        <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan">
-
-                        <div class="text">
-                            <h3>Simple, Refined Comfort</h3>
-                            <p>1 King Bed | ! En-suite Shower | 1 Desk</p>
-                            <p>| 1 Mini-Fridge | Pool-side Terrace /</p>
-                            <p>Pool-View Balcony</p>
-                        </div>
-
-
-                        <p class="foot">SUITE COUNT: 5</p>
-                    </div>
-                </div>
-
-                <div class="room__element room__element--shared-suite" >
-                    <div class="left text-side">
-                        <h2>Shared Suite</h2>
-
-                        <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan">
-
-                        <div class="text">
-                            <h3>Share & Connect</h3>
-                            <p>2 Single Beds | 1 En-suite Shower | 1</p>
-                            <p>Desk | 1 Mini-Fridge | Pool-side Terrace</p>
-                            <p>/ Pool-View Balcony</p>
-                        </div>
-
-
-                        <p class="foot">SUITE COUNT: 3</p>      
-                    </div>
-                    <div class="right no-pad">
-                        <div class="picture-area"></div>
-                    </div>
-                </div>
-
-                <div class="room__element room__element--quad-suite" >
-                    <div class="left no-pad">
-                        <div class="picture-area"></div>
-                    </div>
-                    <div class="right text-side">
-                        <h2>Quad Suite</h2>
-
-                        <img src="../img/room/bungalow-plane.png" alt="bungalow" class="plan">
-
-                        <div class="text">
-                            <h3>Desgined for Group Sharing</h3>
-                            <p>4 Single Beds | 1 En-suite Shower | 1</p>
-                            <p>Desk | 1 Mini-Fridge | Pool-View</p>
-                            <p>Balcony</p>
-                        </div>
-
-
-                        <p class="foot">SUITE COUNT: 1</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+        
 
 
         <section class="experience">
             <div class="container">
                 <h2>Experiences</h2>
                 <div class="experience__container">
+                    <div class="experience__element">
+                        <div class="experience__photo experience__photo_1">
+
+                        </div>
+
+                        <div class="experience__content">
+                            <h3>Company Outings</h3>
+                            <p>A private setting for company stays, team gatherings, workshops, and time together outside the usual
+                                working environment.... <a href="#">READ MORE</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="experience__element">
+                        <div class="experience__photo experience__photo_1">
+
+                        </div>
+
+                        <div class="experience__content">
+                            <h3>Family & Group Stays</h3>
+                            <p>Bring everyone together in one private property while still enjoying the comfort and privacy of individual
+                                rooms..... <a href="#">READ MORE</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="experience__element">
+                        <div class="experience__photo experience__photo_1">
+
+                        </div>
+
+                        <div class="experience__content">
+                            <h3>Private Gatherings</h3>
+                            <p>A private setting for suitable social gatherings, celebrations, and group experiences. <a href="#">READ MORE</a>
+                            </p>
+                        </div>
+                    </div>
+
+
+                    
+
+
+
                     <div class="experience__element">
                         <div class="experience__photo experience__photo_1">
 
@@ -1081,7 +1460,7 @@ stays and privately hosted gatherings.
         </section>
 
 
-        <section class="dining">
+        <!-- <section class="dining">
             <div class="container">
                 <h2>In-house Dining</h2>
                 <div class="dining__container">
@@ -1116,17 +1495,11 @@ stays and privately hosted gatherings.
                     </div>
                 </div>
             </div>
-        </section>
+        </section> -->
 
 
-        <section class="prev">
+        
 
-            <div class="bg"></div>
-            <h3>Oasis by Where Next</h3>
-            <p>BALI RETREAT CENTER</p>
-
-            
-        </section>
 
         <div class="reservation">
             <div class="container">
@@ -1519,6 +1892,99 @@ stays and privately hosted gatherings.
     </div>
 
 
+
+    <section class="gallery-expanded">
+        <div class="gallery-expanded-hero">
+            <div class="bg"></div>
+            <div class="gallery-expanded-inner-hero">
+                <div class="gallery-expanded-inner">
+                    <div class="gallery-expanded-inner-header">
+                        <div>
+                            <h2 class="gallery-expanded-inner-room-title">
+                                King room
+                            </h2>
+                        </div>
+                        <div>
+                            <button class="close">X</button>
+                        </div>
+                    </div>
+                    <div class="gallery-expanded-inner-photos-hero">
+                        <div class="gallery-expanded-inner-photos">
+                            <!-- <div>
+                                <img src="../img/gallery/1.jpg" alt="te">
+                            </div> -->
+                            <img src="../img/gallery/1.jpg" alt="te">
+                        </div>
+                    </div>
+                    <div class="gallery-expanded-inner-miniature">
+                        <div>
+                            <img src="../img/gallery/1.jpg" alt="te">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        var roomsgallery = {
+            "king": {
+                'title': "King Room",
+                'photos': [
+                    '../img/gallery/1.jpg',
+                    '../img/gallery/2.jpg',
+                    '../img/gallery/3.jpg'
+                ]
+            },
+            "shared-suite": {
+                'title': "Shared Suite",
+                'photos': [
+                    '../img/19.jpg',
+                    '../img/18.jpg'
+                ]
+            }
+        }
+        function addgalleryphotos(room){
+            $('.gallery-expanded-inner-photos').empty()
+            $('.gallery-expanded-inner-miniature').empty()
+            $('.gallery-expanded').addClass('active')
+            
+
+            roomsgallery[room].photos.forEach((ele,i) => {
+                console.log(ele,i)
+                $('.gallery-expanded-inner-photos').append(`
+                <img src="${ele}" class="gallery-expanded-inner-photos-g ${i == 0 ? 'active' : ''} gallery-expanded-inner-photos-${i}" data-photo="gallery-expanded-inner-photos-${i}" alt="te">
+                `)
+                $('.gallery-expanded-inner-miniature').append(`
+                <img src="${ele}" class="gallery-expanded-inner-photos-m ${i == 0 ? 'active' : ''} " id="gallery-expanded-inner-photos-${i}" alt="te">
+                `)
+            })
+        }
+
+        $('.gallery-expanded-inner-header .close').click(e=>{
+            $('.gallery-expanded').removeClass('active')
+        })
+
+        
+
+        $('body').on('click', '.gallery-expanded-inner-photos-m', e=>{
+            console.log($(e.currentTarget).attr('id'))
+            idg  = $(e.currentTarget).attr('id')
+            
+            if($(e.currentTarget).hasClass('active')){
+                return
+            }else{
+                $('.gallery-expanded-inner-photos-m').removeClass('active')
+                $('.gallery-expanded-inner-photos-g').removeClass('active')
+
+                $(e.currentTarget).addClass('active')
+                $(`.${idg}`).addClass('active')
+            }
+        })
+        // addgalleryphotos('king')
+    </script>
+
+
     
     
 
@@ -1588,6 +2054,8 @@ stays and privately hosted gatherings.
                 if(current >= $('.photogallery-ele').length +1){
                     current = 1
                 }
+                $('.photogallery-ele.previ').removeClass('previ')
+                $('.photogallery-ele.active').addClass('previ')
                 
                 $('.photogallery-ele.active').removeClass('active')
                 $(`#photogallery-${current}`).addClass('active')
@@ -1604,7 +2072,7 @@ stays and privately hosted gatherings.
             }
             
 
-        },5000)
+        },7000)
 
 
     </script>
@@ -1652,7 +2120,7 @@ stays and privately hosted gatherings.
     let gallerypics = document.querySelector('.services2 .right')
     gsap.to(gallerypics,{
         // top: 20,
-        y: -80,
+        y: -180,
         // scale: 1.3,
         scrollTrigger:{
             trigger: hocontr,
@@ -1761,49 +2229,49 @@ stays and privately hosted gatherings.
         // })
 
 
-        let headc = document.querySelectorAll('.experienceremember .container > *');
+        // let headc = document.querySelectorAll('.experienceremember .container > *');
 
 // 2. Setup your GSAP timeline with ScrollTrigger
 // Note: We use the container as the trigger now, so the whole block fires together
-    const tl2 = gsap.timeline({
-    scrollTrigger: {
-        trigger: ".experienceremember .container",
-        start: 'top 80%',
-        end: 'bottom 60%',
-        scrub: 1.5,
-        markers: true,
-        toggleActions: 'play none play reset'
-    }
-});
+//     const tl2 = gsap.timeline({
+//     scrollTrigger: {
+//         trigger: ".experienceremember .container",
+//         start: 'top 80%',
+//         end: 'bottom 60%',
+//         scrub: 1.5,
+//         markers: true,
+//         toggleActions: 'play none play reset'
+//     }
+// });
 
 // 3. Loop through each child element to animate them safely
-headc.forEach((element) => {
-    // Check if the element contains actual text to split (h1, h2, p, span, etc.)
-    // If it's a structural div, an image, or a button, we animate it without splitting
-    const isTextElement = ['H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'P', 'SPAN', 'LI'].includes(element.tagName);
+// headc.forEach((element) => {
+//     // Check if the element contains actual text to split (h1, h2, p, span, etc.)
+//     // If it's a structural div, an image, or a button, we animate it without splitting
+//     const isTextElement = ['H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'P', 'SPAN', 'LI'].includes(element.tagName);
 
-    if (isTextElement && element.textContent.trim().length > 0) {
-        // Split the text element into lines
-        const itemSplitted = new SplitType(element, { types: 'lines' });
+//     if (isTextElement && element.textContent.trim().length > 0) {
+//         // Split the text element into lines
+//         const itemSplitted = new SplitType(element, { types: 'lines' });
         
-        // Animate the text lines
-        tl2.from(itemSplitted.lines, { 
-            yPercent: 100,      // Using yPercent: 100 pushes it exactly below its own bounding box
-            opacity: 0,         // Optional: keep 0 if you want a subtle fade, or remove for a hard geometric cut
-            stagger: 0.08, 
-            duration: 1.2, 
-            ease: 'power3.out'  // Smooth deceleration instead of a bounce
-        }, "-=0.6"); // "-=0.5" overlaps animations slightl2y so it flows better
-    } else {
-        // If it's an image, button, or layout div, animate the whole element together
-        tl2.from(element, {
-            y: 60,
-            opacity: 0,
-            duration: 1.2,
-            ease: 'power3.out'
-        }, "-=0.6");
-    }
-});
+//         // Animate the text lines
+//         tl2.from(itemSplitted.lines, { 
+//             yPercent: 100,      // Using yPercent: 100 pushes it exactly below its own bounding box
+//             opacity: 0,         // Optional: keep 0 if you want a subtle fade, or remove for a hard geometric cut
+//             stagger: 0.08, 
+//             duration: 1.2, 
+//             ease: 'power3.out'  // Smooth deceleration instead of a bounce
+//         }, "-=0.6"); // "-=0.5" overlaps animations slightl2y so it flows better
+//     } else {
+//         // If it's an image, button, or layout div, animate the whole element together
+//         tl2.from(element, {
+//             y: 60,
+//             opacity: 0,
+//             duration: 1.2,
+//             ease: 'power3.out'
+//         }, "-=0.6");
+//     }
+// });
 
 
         
@@ -1903,21 +2371,129 @@ headc.forEach((element) => {
     <script src="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.2/min/tiny-slider.js"></script>
 
     <script>
-        $('.small-carousel-container')
+        // $('.small-carousel-container')
 
-        var slider = tns({
-            container: '.small-carousel-container',
+        // var slider = tns({
+        //     container: '.small-carousel-container',
+        //     items: 1,
+        //     controls: false,
+
+        // })
+
+        // $('.small-carousel-controls-left-bungalow').click(e=>{
+        //     slider.goTo('prev')
+        // })
+        // $('.small-carousel-controls-right-bungalow').click(e=>{
+        //     slider.goTo('next')
+        // })
+
+        
+
+
+        // var slider = tns({
+        //     container: '.private-carousel-content',
+        //     items: 1,
+        //     controls: true,
+        //     responsive: {
+        //         // 640: {
+        //         //     items: 2
+        //         // }
+        //     }
+        // })
+
+
+        var sliderbungalow = tns({
+            container: '.picture-area-carousel-bungalow',
             items: 1,
             controls: false,
-
+            nav: false,
+            responsive: {
+                // 640: {
+                //     items: 2
+                // }
+            }
         })
-
         $('.small-carousel-controls-left-bungalow').click(e=>{
-            slider.goTo('prev')
+            sliderbungalow.goTo('prev')
         })
         $('.small-carousel-controls-right-bungalow').click(e=>{
-            slider.goTo('next')
+            sliderbungalow.goTo('next')
         })
+
+        var sliderpremiereking = tns({
+            container: '.picture-area-carousel-premiere-king',
+            items: 1,
+            controls: false,
+            nav: false,
+            responsive: {
+                // 640: {
+                //     items: 2
+                // }
+            }
+        })
+        $('.small-carousel-controls-left-premiere-king').click(e=>{
+            sliderpremiereking.goTo('prev')
+        })
+        $('.small-carousel-controls-right-premiere-king').click(e=>{
+            sliderpremiereking.goTo('next')
+        })
+
+        var sliderpremiereking = tns({
+            container: '.picture-area-carousel-premiere-king',
+            items: 1,
+            controls: false,
+            nav: false,
+            responsive: {
+                // 640: {
+                //     items: 2
+                // }
+            }
+        })
+        $('.small-carousel-controls-left-premiere-king').click(e=>{
+            sliderpremiereking.goTo('prev')
+        })
+        $('.small-carousel-controls-right-premiere-king').click(e=>{
+            sliderpremiereking.goTo('next')
+        })
+
+        var sliderking = tns({
+            container: '.picture-area-carousel-king',
+            items: 1,
+            controls: false,
+            nav: false,
+            responsive: {
+                // 640: {
+                //     items: 2
+                // }
+            }
+        })
+        $('.small-carousel-controls-left-king').click(e=>{
+            sliderking.goTo('prev')
+        })
+        $('.small-carousel-controls-right-king').click(e=>{
+            sliderking.goTo('next')
+        })
+
+
+        var slidersharedsuite = tns({
+            container: '.picture-area-carousel-shared-suite',
+            items: 1,
+            controls: false,
+            nav: false,
+            responsive: {
+                // 640: {
+                //     items: 2
+                // }
+            }
+        })
+        $('.small-carousel-controls-left-shared-suite').click(e=>{
+            slidersharedsuite.goTo('prev')
+        })
+        $('.small-carousel-controls-right-shared-suite').click(e=>{
+            slidersharedsuite.goTo('next')
+        })
+
+        console.log('td')
     </script>
 
 
@@ -2001,6 +2577,41 @@ ScrollTrigger.create({
 
     // Listen for screen size changes
     mediaQuery.addEventListener('change', handleWidthChange);
+</script>
+
+<script>
+    function setupHoverToggle(targetSelector, affectedSelector, classToToggle) {
+    $(targetSelector).hover(
+        function() {
+        // Mouse inside
+        $(affectedSelector).addClass(classToToggle);
+        },
+        function() {
+        // Mouse outside
+        $(affectedSelector).removeClass(classToToggle);
+        }
+    );
+    }
+
+    // Usage Example:
+    setupHoverToggle('.menuheader-expand', '.menuheader-ext', 'active');
+</script>
+
+<script>
+    $('.btn-scroll').on('click', function(e) {
+        e.preventDefault();
+        
+        // Get the target selector or ID from the clicked element's data attribute
+        var targetId = $(this).data('element');
+        var $target = $('#' + targetId);
+
+        // Animate scroll if the target element exists
+        if ($target.length) {
+            $('html, body').animate({
+            scrollTop: $target.offset().top
+            }, 800); // Duration in milliseconds (800ms)
+        }
+        });
 </script>
 </body>
 </html>
