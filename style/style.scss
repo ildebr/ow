@@ -463,6 +463,7 @@ body,html{
 
     h2{
         margin-top: 15px;
+        margin-bottom: 10px;
     }
 
     &__container{
@@ -2098,8 +2099,9 @@ transform: rotate(45deg) translate(-3px, -3px);
     text-align: center;
     padding: 3rem 0;
     p.b{
-        font-family: "Bebas Neue", sans-serif;
+        font-family: "Montserrat", sans-serif;
         font-size: 20px;
+        font-weight: 600;
     }
     h2{
         font-size: 28px;
@@ -2112,6 +2114,7 @@ transform: rotate(45deg) translate(-3px, -3px);
     }
     h2{
         max-width: 700px;
+        font-family: "Newsreader", sans-serif;
     }
 }
 
@@ -3958,29 +3961,90 @@ margin-top: 20px;
 
 }
 
+@media (max-width: 600px) {
+    .photoshoot{
+        .lens{
+            h1{
+                font-size: 35px !important;
+            }
+        }
+    }
+}
+
 
 .photoshoot{
+    .site-main{
+        height: unset;
+        background-color: #faf8f6;
+    }
+    h3{
+        font-family: "Newsreader", sans-serif;
+
+    }
+    .text-c{
+        margin-top: 40px;
+        margin-bottom: 40px;
+        h2{
+            font-weight: 500;
+        }
+    }
+    .center{
+        text-align: center;
+    }
     .lens{
-        height: 900px;
+        height: 90vh;
         width: 100%;
-        // background-image: url(../img/);
+        background-image: url(../img/2M5A1168-3.jpeg);
+        background-position: center;
+        background-size: cover;
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
+        color: white;
+        padding: 20px;
+        gap: 20px;
+        h1{
+            font-family: "Newsreader", serif;
+            font-size: 42px;
+            max-width: 500px;
+            font-weight: 300;
+            // margin-bottom: 15px;
+        }
+        p{
+            // margin-bottom: 10px;
+            max-width: 383px;
+            text-align: center;
+        }
     }
+
+    .inqui{
+        background-color: #777e6e;
+        padding: 10px 35px;
+        color: white;
+        text-decoration: none;
+        font-family: "Lato", sans-serif;
+        font-size: 15px;
+    }
+
 
     .gridh{
         &-text{
             padding: 28px;
             h3{
                 margin-bottom: 16px;
+                font-family: "Newsreader", serif;
+                font-weight: 500;
+                font-size: 22px;
+                font-size: 22px;
+                font-weight: 500;
             }
             p{
                 margin-bottom: 16px;
             }
             h4{
                 margin-bottom: 16px;
+                font-weight: 500;
             }
             .pricing-grid{
                 display: grid;
@@ -3991,7 +4055,15 @@ margin-top: 20px;
         &-photo{
             width: 100%;
             height: 100%;
-
+            
+            object-fit: cover;
+            overflow: hidden;
+            img{
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+                object-position: center;
+            }
         }
         
     }
@@ -4015,6 +4087,7 @@ margin-top: 20px;
         align-items: center;
         justify-content: center;
         grid-template-rows: 50px 20px auto;
+        
         &_cont{
             display: flex;
             gap: 10px;
@@ -4059,6 +4132,32 @@ margin-top: 20px;
         }
         // padding:;
     }
+    .header-h3{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        object-position: center;
+        max-height: 240px;
+        text-align: center;
+    }
+    .pho{
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+}
+
+@media (max-width: 799px) {
+    .gridh{
+        display: flex;
+        flex-direction: column;
+        &-photo{
+            order: 1;
+            max-height: 240px;
+        }
+        &-text{
+            order: 2;
+        }
+    }
 }
 
 
@@ -4067,6 +4166,7 @@ margin-top: 20px;
         display: grid;
         .gridh-photo{
             position: relative;
+            max-height: 300pxs;
             img{
                 position: absolute;
                 height: 100%;
@@ -4081,5 +4181,6 @@ margin-top: 20px;
     }
     .gridh2{
         grid-template-columns: 35% 65%;
+        max-height: 400px;
     }
 }
