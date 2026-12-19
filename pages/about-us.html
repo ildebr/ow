@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style/style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.slim.js" integrity="sha256-UgvvN8vBkgO0luPSUl2s8TIlOSYRoGFAX4jlCIm9Adc=" crossorigin="anonymous"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.4/tiny-slider.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap" rel="stylesheet">
+
+
+
+</head>
+<body class="aboutus">
+
+    
+
+    <div id="scrollsmoother-container">
+        <div class="booking-initial">
+
+        </div>
+
+        <nav class="site-nav2">
+            <div class="container">
+                <div class="logo">
+                    <a href="/">
+                        <img src="../img/logoe.png" class="site-nav2-logo" alt="logo">
+                    </a>
+                </div>
+                <div id="menuToggle">
+                    <!--
+                    A fake / hidden checkbox is used as click reciever,
+                    so you can use the :checked selector on it.
+                    -->
+                    <!-- <input type="checkbox" id="menuCheckbox" /> -->
+                    
+                    <!--
+                    Some spans to act as a hamburger.
+                    
+                    They are acting like a real hamburger,
+                    not that McDonalds stuff.
+                    -->
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    
+                    <!--
+                    Too bad the menu has to be inside of the button
+                    but hey, it's pure CSS magic.
+                    -->
+                    <ul id="menu">
+                    <!-- 
+                    We can use a label here to close upon click (when doing same page navigation), this
+                    does require a slight bit of JS.
+                    -->
+                    <li>
+                        <a href="#">
+                        <label for="menuCheckbox" onclick="this.parentNode.click();">Home</label>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#about">
+                        <label for="menuCheckbox" onclick="this.parentNode.click();">About</label>
+                        </a>
+                    </li>
+                    
+                    <!-- These just close the menu -->
+                    <li><label for="menuCheckbox"><a>Info</a></label></li>
+                    <li><label for="menuCheckbox"><a>Contact</a></label></li>
+                    
+                    <!-- Or just use regular URLs -->
+                    <li>
+                        <a href="https://erikterwan.com/" target="_blank">Show me more</a>
+                    </li>
+                    </ul>
+                </div>
+                <div class="menuextended">
+                    <div class="menuheader menuheader-expand">
+                        <span>The Venue</span>
+
+                        <div class="menuheader-ext">
+                            <a href="#">Suites</a>
+                            <a href="#">Facilities</a>
+                            <a href="#">Support</a>
+                        </div>
+                    </div>
+                    <a href="#" class="menuheader">
+                        <span>Host Retreats & Gatherings</span>
+                    </a>
+                    <a href="#" class="menuheader">
+                        <span>Photoshoots</span>
+                    </a>
+                    <a href="#" class="menuheader">
+                        <span>About Us</span>
+                    </a>
+                    <a href="#" class="menuheader res">
+                        <span class="">Reservation</span>
+                    </a>
+                    <a href="#" class="menuheader booknow">
+                        <span class="">Book Now</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+        <div class="menuexpanded">
+            <div class="menuexpanded-hero">
+                <div class="menuexpanded-cont">
+                    
+                        
+                        <div class="menuexpanded-cont2">
+                            <div class="menu-photo" id="menu-photo1"></div>
+                            <div class="menu-photo" id="menu-photo2"></div>
+                            <a href="#gallery">Gallery</a>
+                            <a href="#about">About us</a>
+                            <a href="#about">Rooms</a>
+                            <a href="#about"></a>
+
+
+                            <p>
+                                Jl. Nelayan 30 B, Gang Pura Batur <br>
+                                Canggu – Kab. Badung <br>
+                                Bali, 80361 
+                            </p>
+                            
+                        </div>
+                    
+                </div>
+                <div class="menuexpanded-blur">
+
+                </div>
+            </div>
+            
+        </div>
+
+        <main class="site-main">
+            <div class="container">
+                <div class="lens">
+                    <h2>THE STORY OF OASIS</h2>
+
+
+
+                </div>
+
+                <div class="aboutus-text">
+                    <h3>At Oasis, we believe the places we remember most are the ones that bring people closer together.</h3>
+                    <p>Purposefully designed as a private retreat center in the heart of Canggu, every part of the property
+                    was created to balance connection with quiet moments of retreat. Here, groups can move, dine,
+                    celebrate, recharge, and experience Bali together, while still finding peaceful spaces to slow down
+                    and simply be. Surrounded by one of Canggu's last remaining rice fields and a centuries old
+                    Balinese temple, yet only moments from the beach, cafés, restaurants, and boutiques, Oasis offers
+                    the rare balance of feeling tucked away without being disconnected. Even our rooms are
+                    intentionally free from televisions, encouraging conversations to last a little longer, shared meals to
+                    become memories, and meaningful moments to take the place of screen time.</p>
+
+                    <p>
+                        At the heart of it all is our team, a small family whose warmth, genuine care, and personal attention
+                        transform a beautiful venue into a place that feels like home. From remembering your name
+                        moments after you arrive to anticipating the little details that make a stay unforgettable, we hope
+                        every guest leaves Oasis feeling not only well looked after, but truly part of our family.
+                    </p>
+
+                    <h3>THE PEOPLE BEHIND OASIS</h3>
+                    <p>
+                        Our team may be small, but we believe genuine hospitality comes from knowing our guests
+                        personally. Every member of the team works together to ensure each stay feels effortless,
+                        thoughtful, and welcoming, from the first inquiry through to departure. Whether it's remembering
+                        your name, preparing your favorite meal, or helping with the smallest details, we hope every guest
+                        leaves feeling not just well looked after, but part of the Oasis family.
+                    </p>
+
+                    <div class="gridh gridh1">
+                        <div class="gridhl gridh-photo">
+                            <img src="../img/19.jpg" alt="">
+                        </div>
+                        <div class="gridhr gridh-text">
+                            <h3>The people behind Oasis</h3>
+                            <p>
+                        Our team may be small, but we believe genuine hospitality comes from knowing our guests
+                        personally. Every member of the team works together to ensure each stay feels effortless,
+                        thoughtful, and welcoming, from the first inquiry through to departure. Whether it's remembering
+                        your name, preparing your favorite meal, or helping with the smallest details, we hope every guest
+                        leaves feeling not just well looked after, but part of the Oasis family.
+                    </p>
+                        </div>
+                    </div>
+                    <div class="addibe{
+                    bacmroundelo                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+                    }
+                            <div class="by_review_outer">
+                                <div class="by_review">
+                                    <div class="by_review__element">
+                                        <h4>Great place!</h4>
+                                        <p>This retreat was exactly what I needed to unplug and recharge. From the moment I arrived, the peaceful atmosphere and beautiful surroundings made it easy to slow down and breathe.</p>
+                                        <div class="by_area">
+                                            <div class="by_photo">
+                                                <img src="../img/ai-generated-portrait-of-a-young-man-no-facial-expression-facing-the-camera-isolated-white-background-ai-generative-photo.jpg" alt="">
+                                            </div>
+                                            <div class="by_text">
+                                                <h5>Lauren</h5>
+                                                <p>Florida, US</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="by_review__element">
+                                        <h4>Great place!</h4>
+                                        <p>This retreat was exactly what I needed to unplug and recharge. From the moment I arrived, the peaceful atmosphere and beautiful surroundings made it easy to slow down and breathe.</p>
+                                        <div class="by_area">
+                                            <div class="by_photo">
+                                                <img src="../img/ai-generated-portrait-of-a-young-man-no-facial-expression-facing-the-camera-isolated-white-background-ai-generative-photo.jpg" alt="">
+                                            </div>
+                                            <div class="by_text">
+                                                <h5>Lauren</h5>
+                                                <p>Florida, US</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gridhr gridh-photo" >
+                            <img src="../img/19.jpg" alt="">
+                        </div>
+                    </div>
+
+                    <div class="gridh gridh1">
+                        <div class="gridhl gridh-photo">
+                            <img src="../img/19.jpg" alt="">
+                        </div>
+                        <div class="gridhr gridh-text">
+                            <h3>FOLLOW OASIS</h3>
+
+
+                            <div class="ig-hero">
+                                <blockquote
+                                class="instagram-media"
+                                data-instgrm-permalink="https://www.instagram.com/wherenext.oasis/?utm_source=ig_embed&amp;utm_campaign=loading"
+                                data-instgrm-version="14"
+                                style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin:1px; max-width:540px; min-width:326px; padding:0; width:99.375%;"
+                                >
+                                <div style="padding:16px;">
+                                    <a
+                                    href="https://www.instagram.com/wherenext.oasis/?utm_source=ig_embed&amp;utm_campaign=loading"
+                                    style="background:#FFFFFF; line-height:0; padding:0; text-align:center; text-decoration:none; width:100%;"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    >
+                                    View this profile on Instagram
+                                    </a>
+                                </div>
+                                </blockquote>
+                            </div>
+                            <script async src="https://instagram.com/embed.js"></script>
+                            
+                        </div>
+                    </div>
+                    
+                </div>
+
+
+            </div>
+        </main>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.2/min/tiny-slider.js"></script>
+    <script>
+        var slider = tns({
+             container: '.by_review',
+             items: 1,
+             controls: false,
+
+         })
+
+         $('.by_review_control_left').click(e=>{
+            slider.goTo('prev')
+        })
+        $('.by_review_control_right').click(e=>{
+            slider.goTo('next')
+        })
+    </script>
+</body>

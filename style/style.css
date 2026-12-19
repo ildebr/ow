@@ -2970,9 +2970,12 @@ h3 {
 }
 
 @media (max-width: 600px) {
-  .photoshoot .lens h1 {
+  .photoshoot .lens h1, .aboutus .lens h1, .faq__element .lens h1 {
     font-size: 35px !important;
   }
+}
+.photoshoot .site-nav2 .container {
+  padding-right: 0;
 }
 .photoshoot .site-main {
   height: unset;
@@ -3023,46 +3026,16 @@ h3 {
   font-family: "Lato", sans-serif;
   font-size: 15px;
 }
-.photoshoot .gridh-text {
-  padding: 28px;
-}
-.photoshoot .gridh-text h3 {
-  margin-bottom: 16px;
-  font-family: "Newsreader", serif;
-  font-weight: 500;
-  font-size: 22px;
-  font-size: 22px;
-  font-weight: 500;
-}
-.photoshoot .gridh-text p {
-  margin-bottom: 16px;
-}
-.photoshoot .gridh-text h4 {
-  margin-bottom: 16px;
-  font-weight: 500;
-}
-.photoshoot .gridh-text .pricing-grid {
-  display: grid;
-  grid-template-columns: 7ch auto;
-  gap: 20px;
-}
-.photoshoot .gridh-photo {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  overflow: hidden;
-}
-.photoshoot .gridh-photo img {
-  height: 100%;
-  width: 100%;
-  object-fit: cover;
-  object-position: center;
-}
 .photoshoot .line {
   height: 1px;
-  width: 12px;
+  width: 30px;
   margin-bottom: 16px;
-  background-color: black;
+  background-color: #adadad;
+}
+.photoshoot .line.center {
+  margin: 8px auto 16px;
+  width: 40px;
+  background-color: #8c8c8c;
 }
 .photoshoot .item {
   width: 160px;
@@ -3076,6 +3049,10 @@ h3 {
   align-items: center;
   justify-content: center;
   grid-template-rows: 50px 20px auto;
+}
+.photoshoot .item p {
+  font-size: 14px;
+  line-height: 1.4;
 }
 .photoshoot .item_cont {
   display: flex;
@@ -3092,6 +3069,9 @@ h3 {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+.photoshoot .item h5 {
+  font-weight: 600;
 }
 .photoshoot .inq {
   background-color: rgb(122, 128, 113);
@@ -3115,6 +3095,14 @@ h3 {
 .photoshoot .create-your-shoot .inq {
   margin-top: 20px;
 }
+.photoshoot .create-your-shoot p {
+  max-width: 391px;
+  text-align: center;
+  line-height: 1.4;
+}
+.photoshoot .create-your-shoot h2 {
+  font-weight: 400;
+}
 .photoshoot .header-h3 {
   height: 100%;
   width: 100%;
@@ -3122,9 +3110,12 @@ h3 {
   object-position: center;
   max-height: 240px;
   text-align: center;
+  font-size: 24px;
+  margin-top: 35px;
+  font-weight: 400;
 }
 .photoshoot .pho {
-  padding-top: 4rem;
+  padding-top: 2rem;
   padding-bottom: 4rem;
 }
 
@@ -3141,6 +3132,45 @@ h3 {
     order: 2;
   }
 }
+.gridh-text {
+  padding: 28px;
+}
+.gridh-text h3 {
+  margin-bottom: 16px;
+  font-family: "Newsreader", serif;
+  font-weight: 500;
+  font-size: 22px;
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+.gridh-text p {
+  margin-bottom: 16px;
+}
+.gridh-text h4 {
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+.gridh-text .pricing-grid {
+  display: grid;
+  grid-template-columns: 7ch auto;
+  gap: 20px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.gridh-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  overflow: hidden;
+}
+.gridh-photo img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
 @media (min-width: 800px) {
   .gridh {
     display: grid;
@@ -3156,12 +3186,169 @@ h3 {
     object-fit: cover;
   }
   .gridh1 {
-    grid-template-columns: 50% 50%;
+    grid-template-columns: 55% 45%;
   }
   .gridh2 {
-    grid-template-columns: 35% 65%;
+    grid-template-columns: 40% 60%;
     max-height: 400px;
   }
+}
+.aboutus .site-main {
+  height: unset;
+  background-color: transparent;
+}
+.aboutus .ig-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.aboutus h3 {
+  font-size: 37px;
+  line-height: 44px;
+  font-size: 29px;
+  line-height: 36px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-family: "Newsreader", serif;
+  font-weight: 500;
+  max-width: 680px;
+  text-align: center;
+  margin: 0 auto;
+  margin-top: 3rem;
+  margin-bottom: 2rem;
+}
+.aboutus-text {
+  padding: 1rem;
+}
+.aboutus-text > p {
+  max-width: 720px;
+  margin: 0 auto;
+}
+.aboutus-text > h3 {
+  font-size: 39px;
+  line-height: 45px;
+}
+.aboutus .lens {
+  height: 40vh;
+  width: 100%;
+  background-image: url(../img/2M5A1168-3.jpeg);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  padding: 20px;
+  gap: 20px;
+}
+.aboutus .lens h1 {
+  font-family: "Newsreader", serif;
+  font-size: 42px;
+  max-width: 500px;
+  font-weight: 300;
+}
+.aboutus .lens p {
+  max-width: 383px;
+  text-align: center;
+}
+.aboutus p {
+  padding: 0 60px;
+  font-size: 15px;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-family: "Lato", sans-serif;
+  line-height: 27px;
+}
+.aboutus .by_review_control {
+  display: flex;
+}
+.aboutus .by_review_control_e {
+  display: flex;
+}
+.aboutus .by_review_control_left {
+  transform: rotate(180deg);
+}
+.aboutus .by_review_control svg {
+  height: 20px;
+  width: 29px;
+}
+.aboutus .by_review_outer {
+  overflow: hidden;
+}
+.aboutus .by_review p {
+  text-align: left;
+  padding: 0;
+}
+.aboutus .by_review .by_area {
+  display: grid;
+  grid-template-columns: 40px auto;
+  gap: 15px;
+}
+.aboutus .by_review .by_text p {
+  margin-bottom: 10px;
+}
+.aboutus .by_review .by_photo img {
+  height: 40px;
+  width: 40px;
+  border-radius: 100px;
+}
+.aboutus .gridh2 {
+  max-height: unset;
+}
+
+.faqpage .site-main {
+  background-color: transparent;
+}
+.faqpage .site-main .faq .container {
+  padding: 2rem;
+}
+.faqpage .site-main .faq .container h2 {
+  font-size: 24px;
+  font-weight: 500;
+}
+.faqpage .faq__element {
+  background-color: #f1f1f1;
+  background: transparent;
+  border-top: 1px solid #4a4a4a;
+}
+.faqpage .faq__element__header h4 {
+  font-weight: 400;
+  font-family: "Newsreader", serif;
+  font-size: 22px;
+  color: #46484c;
+}
+.faqpage .faq__element__content p {
+  font-family: "Newsreader", serif;
+  font-size: 18px;
+}
+.faqpage .lens {
+  height: 40vh;
+  width: 100%;
+  background-image: url(../img/2M5A1168-3.jpeg);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  padding: 20px;
+  gap: 20px;
+}
+.faqpage .lens h1 {
+  font-family: "Newsreader", serif;
+  font-size: 42px;
+  max-width: 500px;
+  font-weight: 300;
+}
+.faqpage .lens p {
+  max-width: 383px;
+  text-align: center;
+}
+.faqpage .faq__container {
+  max-width: 500px;
+  margin: 0 auto;
 }
 
 /*# sourceMappingURL=style.css.map */

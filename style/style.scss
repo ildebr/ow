@@ -3962,7 +3962,7 @@ margin-top: 20px;
 }
 
 @media (max-width: 600px) {
-    .photoshoot{
+    .photoshoot,.aboutus, .faq__element{
         .lens{
             h1{
                 font-size: 35px !important;
@@ -3973,6 +3973,11 @@ margin-top: 20px;
 
 
 .photoshoot{
+    .site-nav2{
+        .container{
+            padding-right: 0;
+        }
+    }
     .site-main{
         height: unset;
         background-color: #faf8f6;
@@ -4028,50 +4033,18 @@ margin-top: 20px;
     }
 
 
-    .gridh{
-        &-text{
-            padding: 28px;
-            h3{
-                margin-bottom: 16px;
-                font-family: "Newsreader", serif;
-                font-weight: 500;
-                font-size: 22px;
-                font-size: 22px;
-                font-weight: 500;
-            }
-            p{
-                margin-bottom: 16px;
-            }
-            h4{
-                margin-bottom: 16px;
-                font-weight: 500;
-            }
-            .pricing-grid{
-                display: grid;
-                grid-template-columns: 7ch auto;
-                gap: 20px;
-            }
-        }
-        &-photo{
-            width: 100%;
-            height: 100%;
-            
-            object-fit: cover;
-            overflow: hidden;
-            img{
-                height: 100%;
-                width: 100%;
-                object-fit: cover;
-                object-position: center;
-            }
-        }
-        
-    }
+    
     .line{
         height: 1px;
-        width: 12px;
+        width: 30px;
         margin-bottom: 16px;
-        background-color: black;
+        background-color: #adadad;
+
+        &.center{
+            margin: 8px auto 16px;
+            width: 40px;
+            background-color: #8c8c8c;
+        }
     }
 
     .item{
@@ -4087,6 +4060,11 @@ margin-top: 20px;
         align-items: center;
         justify-content: center;
         grid-template-rows: 50px 20px auto;
+
+        p{
+            font-size: 14px;
+            line-height: 1.4;
+        }
         
         &_cont{
             display: flex;
@@ -4103,6 +4081,10 @@ margin-top: 20px;
             display: flex;
             align-items: center;
             justify-content: center;
+        }
+
+        h5{
+            font-weight: 600;
         }
     }
 
@@ -4130,6 +4112,14 @@ margin-top: 20px;
             // color: black;
             margin-top: 20px;
         }
+        p{
+            max-width: 391px;
+            text-align: center;
+            line-height: 1.4;
+        }
+        h2{
+            font-weight: 400;
+        }
         // padding:;
     }
     .header-h3{
@@ -4139,9 +4129,13 @@ margin-top: 20px;
         object-position: center;
         max-height: 240px;
         text-align: center;
+
+        font-size: 24px;
+        margin-top: 35px;
+        font-weight: 400;
     }
     .pho{
-        padding-top: 4rem;
+        padding-top: 2rem;
         padding-bottom: 4rem;
     }
 }
@@ -4158,6 +4152,49 @@ margin-top: 20px;
             order: 2;
         }
     }
+}
+
+.gridh{
+    &-text{
+        padding: 28px;
+        h3{
+            margin-bottom: 16px;
+            font-family: "Newsreader", serif;
+            font-weight: 500;
+            font-size: 22px;
+            font-size: 22px;
+            font-weight: 500;
+            letter-spacing: 3px;
+        }
+        p{
+            margin-bottom: 16px;
+        }
+        h4{
+            margin-bottom: 16px;
+            font-weight: 500;
+        }
+        .pricing-grid{
+            display: grid;
+            grid-template-columns: 7ch auto;
+            gap: 20px;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+    }
+    &-photo{
+        width: 100%;
+        height: 100%;
+        
+        object-fit: cover;
+        overflow: hidden;
+        img{
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+    }
+    
 }
 
 
@@ -4177,10 +4214,203 @@ margin-top: 20px;
     }
     
     .gridh1{
-        grid-template-columns: 50% 50%;
+        grid-template-columns: 55% 45%;
     }
     .gridh2{
-        grid-template-columns: 35% 65%;
+        grid-template-columns: 40% 60%;
         max-height: 400px;
+    }
+}
+
+
+
+.aboutus{
+    .site-main{
+        height: unset;
+        background-color: transparent;
+    }
+    .ig-hero{
+        display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+    h3{
+        font-size: 37px;
+        line-height: 44px;
+        font-size: 29px;
+        line-height: 36px;
+        margin-bottom: 20px;
+        text-align: center;
+        font-family: "Newsreader", serif;
+        font-weight: 500;
+        max-width: 680px;
+        text-align: center;
+        margin: 0 auto;
+        margin-top: 3rem;
+        margin-bottom: 2rem;
+    }
+    &-text{
+        padding: 1rem;
+
+
+        & > p{
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        & > h3{
+            font-size: 39px;
+            line-height: 45px;
+        }
+    }
+    .lens{
+        height: 40vh;
+        width: 100%;
+        background-image: url(../img/2M5A1168-3.jpeg);
+        background-position: center;
+        background-size: cover;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        padding: 20px;
+        gap: 20px;
+        h1{
+            font-family: "Newsreader", serif;
+            font-size: 42px;
+            max-width: 500px;
+            font-weight: 300;
+            // margin-bottom: 15px;
+        }
+        p{
+            // margin-bottom: 10px;
+            max-width: 383px;
+            text-align: center;
+        }
+    }
+
+    
+    p{
+        padding: 0 60px;
+        font-size: 15px;
+        margin-bottom: 1rem;
+        text-align: center;
+        font-family: 'Lato', sans-serif;
+        line-height: 27px;
+    }
+
+    .by_review{
+        &_control{
+            display: flex;
+            &_e{
+                display: flex;
+            }
+            &_left{
+                transform: rotate(180deg);
+            }
+            svg{
+                height: 20px;
+                width: 29px;
+            }
+
+        }
+        &_outer{
+            overflow: hidden;
+        }
+        p{
+            text-align: left;
+            padding: 0;
+        }
+        .by_area{
+            display: grid;
+            grid-template-columns: 40px auto;
+            gap: 15px;
+        }
+        .by_text{
+            p{
+                margin-bottom: 10px;
+            }
+        }
+        .by_photo{
+            img{
+                height: 40px;
+                width: 40px;
+                border-radius: 100px;
+            }
+        }
+    }
+    .gridh2{
+        max-height: unset;
+        
+    }
+}
+
+.faqpage{
+    .site-main{
+        background-color: transparent;
+        .faq .container{
+            padding: 2rem;
+            h2{
+                font-size: 24px;
+                font-weight: 500;
+            }
+        }
+        
+    }
+
+    
+
+    .faq__element{
+        background-color: #f1f1f1;
+        background: transparent;
+        border-top: 1px solid #4a4a4a;
+
+        &__header{
+
+            h4{
+                font-weight: 400;
+                font-family: "Newsreader", serif;
+                font-size: 22px;
+                color: #46484c;
+            }
+        }
+
+        &__content{
+            p{
+                font-family: "Newsreader", serif;
+                font-size: 18px;
+            }
+        }
+    }
+
+    .lens{
+        height: 40vh;
+        width: 100%;
+        background-image: url(../img/2M5A1168-3.jpeg);
+        background-position: center;
+        background-size: cover;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        padding: 20px;
+        gap: 20px;
+        h1{
+            font-family: "Newsreader", serif;
+            font-size: 42px;
+            max-width: 500px;
+            font-weight: 300;
+            // margin-bottom: 15px;
+        }
+        p{
+            // margin-bottom: 10px;
+            max-width: 383px;
+            text-align: center;
+        }
+    }
+    .faq__container{
+        max-width: 500px;
+        margin: 0 auto;
     }
 }

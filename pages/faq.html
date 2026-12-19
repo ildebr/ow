@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style/style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.slim.js" integrity="sha256-UgvvN8vBkgO0luPSUl2s8TIlOSYRoGFAX4jlCIm9Adc=" crossorigin="anonymous"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.4/tiny-slider.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap" rel="stylesheet">
+
+
+
+</head>
+<body class="faqpage">
+
+    
+
+    <div id="scrollsmoother-container">
+        <div class="booking-initial">
+
+        </div>
+
+        <nav class="site-nav2">
+            <div class="container">
+                <div class="logo">
+                    <a href="/">
+                        <img src="../img/logoe.png" class="site-nav2-logo" alt="logo">
+                    </a>
+                </div>
+                <div id="menuToggle">
+                    <!--
+                    A fake / hidden checkbox is used as click reciever,
+                    so you can use the :checked selector on it.
+                    -->
+                    <!-- <input type="checkbox" id="menuCheckbox" /> -->
+                    
+                    <!--
+                    Some spans to act as a hamburger.
+                    
+                    They are acting like a real hamburger,
+                    not that McDonalds stuff.
+                    -->
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    
+                    <!--
+                    Too bad the menu has to be inside of the button
+                    but hey, it's pure CSS magic.
+                    -->
+                    <ul id="menu">
+                    <!-- 
+                    We can use a label here to close upon click (when doing same page navigation), this
+                    does require a slight bit of JS.
+                    -->
+                    <li>
+                        <a href="#">
+                        <label for="menuCheckbox" onclick="this.parentNode.click();">Home</label>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#about">
+                        <label for="menuCheckbox" onclick="this.parentNode.click();">About</label>
+                        </a>
+                    </li>
+                    
+                    <!-- These just close the menu -->
+                    <li><label for="menuCheckbox"><a>Info</a></label></li>
+                    <li><label for="menuCheckbox"><a>Contact</a></label></li>
+                    
+                    <!-- Or just use regular URLs -->
+                    <li>
+                        <a href="https://erikterwan.com/" target="_blank">Show me more</a>
+                    </li>
+                    </ul>
+                </div>
+                <div class="menuextended">
+                    <div class="menuheader menuheader-expand">
+                        <span>The Venue</span>
+
+                        <div class="menuheader-ext">
+                            <a href="#">Suites</a>
+                            <a href="#">Facilities</a>
+                            <a href="#">Support</a>
+                        </div>
+                    </div>
+                    <a href="#" class="menuheader">
+                        <span>Host Retreats & Gatherings</span>
+                    </a>
+                    <a href="#" class="menuheader">
+                        <span>Photoshoots</span>
+                    </a>
+                    <a href="#" class="menuheader">
+                        <span>About Us</span>
+                    </a>
+                    <a href="#" class="menuheader res">
+                        <span class="">Reservation</span>
+                    </a>
+                    <a href="#" class="menuheader booknow">
+                        <span class="">Book Now</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+        <div class="menuexpanded">
+            <div class="menuexpanded-hero">
+                <div class="menuexpanded-cont">
+                    
+                        
+                        <div class="menuexpanded-cont2">
+                            <div class="menu-photo" id="menu-photo1"></div>
+                            <div class="menu-photo" id="menu-photo2"></div>
+                            <a href="#gallery">Gallery</a>
+                            <a href="#about">About us</a>
+                            <a href="#about">Rooms</a>
+                            <a href="#about"></a>
+
+
+                            <p>
+                                Jl. Nelayan 30 B, Gang Pura Batur <br>
+                                Canggu – Kab. Badung <br>
+                                Bali, 80361 
+                            </p>
+                            
+                        </div>
+                    
+                </div>
+                <div class="menuexpanded-blur">
+
+                </div>
+            </div>
+            
+        </div>
+
+        <main class="site-main">
+            <div class="container">
+                <div class="lens">
+                    <h2></h2>
+
+
+
+                </div>
+                <section class="faq">
+                    <div class="container">
+                        
+                        <h2>Frequently Asked Questions</h2>
+                        <div class="faq__container">
+
+                            <div class="faq__element">
+                                <div class="faq__element__header">
+                                    <h4>Do we rent the entire venue?</h4>
+                                    <div class="faq__element__status">
+                                        <img src="../img/accordion-closed.svg" class="closed active" alt="closed">
+                                        <img src="../img/accordion-open.svg" class="open" alt="open">
+                                    </div>
+                                </div>
+                                <div class="faq__element__content">
+                                    <div class="faq__element__content__inner">
+                                        <p>Yes, Oasis is exclusively yours for the duration of your retreat.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="faq__element">
+                                <div class="faq__element__header">
+                                    <h4>What is the minimum stay?</h4>
+                                    <div class="faq__element__status">
+                                        <img src="../img/accordion-closed.svg" class="closed active" alt="closed">
+                                        <img src="../img/accordion-open.svg" class="open" alt="open">
+                                    </div>
+                                </div>
+                                <div class="faq__element__content">
+                                    <div class="faq__element__content__inner">
+                                        <p>Our standar booking is 6 nights, typically Monday to Sunday</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="faq__element">
+                                <div class="faq__element__header">
+                                    <h4>What is included in the rental?</h4>
+                                    <div class="faq__element__status">
+                                        <img src="../img/accordion-closed.svg" class="closed active" alt="closed">
+                                        <img src="../img/accordion-open.svg" class="open" alt="open">
+                                    </div>
+                                </div>
+                                <div class="faq__element__content">
+                                    <div class="faq__element__content__inner">
+                                        <p>Most retreat are booked 6-12 months in advance.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="faq__element">
+                                <div class="faq__element__header">
+                                    <h4>How far in advaance should we book?</h4>
+                                    <div class="faq__element__status">
+                                        <img src="../img/accordion-closed.svg" class="closed active" alt="closed">
+                                        <img src="../img/accordion-open.svg" class="open" alt="open">
+                                    </div>
+                                </div>
+                                <div class="faq__element__content">
+                                    <div class="faq__element__content__inner">
+                                        <p>Most retreat are booked 6-12 months in advance.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        $('.faq__element__header').click(e=>{
+            console.log(e)
+            // $(e.currentTarget).closest('.faq__element').find('.faq__element__content').toggleClass('active')
+
+            if($(e.currentTarget).closest('.faq__element').find('.faq__element__content').hasClass('active')){
+                $(e.currentTarget).closest('.faq__element').find('.faq__element__content').removeClass('active').addClass('not-active')
+                $(e.currentTarget).closest('.faq__element').find('.closed').addClass('active')
+                $(e.currentTarget).closest('.faq__element').find('.open.active').removeClass('active')
+            }else{
+                $(e.currentTarget).closest('.faq__element').find('.faq__element__content').addClass('active').removeClass('not-active')
+                $(e.currentTarget).closest('.faq__element').find('.closed.active').removeClass('active')
+                $(e.currentTarget).closest('.faq__element').find('.open').addClass('active')
+            }
+        })
+    </script>
+</body>
