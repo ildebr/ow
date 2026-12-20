@@ -4414,3 +4414,154 @@ margin-top: 20px;
         margin: 0 auto;
     }
 }
+
+
+.aboutus .site-footer{
+    background-color: #e9e4e0;
+    img{
+        width: 100%;
+    }
+    .column{
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 30px;
+        gap: 8px;
+
+        h5{
+            color: #46484c;
+            margin-bottom: 14px;
+            font-weight: 500;
+        }
+
+        a{
+            font-family: 'Newsreader', serif;
+            color: black;
+            text-decoration: none;
+            color: #46484c;
+            font-weight: 300;
+            font-size: 14px;
+        }
+    }
+    .line{
+        width: 100%;
+        height: 1px;
+        background-color: #46484c2b;
+        margin-bottom: 25px;
+    }
+}
+
+.site-footer3{
+    background-color: #e9e4e0;
+    .container{
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 21px;
+    }
+
+
+    svg{
+        height: 24px;
+        width: 24px;
+
+        fill: #898886;
+        path{
+            fill: #898886;
+        }
+    }
+
+    .third{
+        color: #898886;
+        /* height: 20px; */
+        font-size: 14px;
+        font-family: "Newsreader", serif;
+
+        &-center{
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+    }
+}
+
+@media (min-width: 800px) {
+
+    .site-footer3{
+    background-color: #e9e4e0;
+    .container{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+
+        padding-right: 40px;
+            padding-left: 40px;
+    }
+
+
+    svg{
+        height: 24px;
+        width: 24px;
+
+        fill: #898886;
+        path{
+            fill: #898886;
+        }
+    }
+
+    .third{
+        color: #898886;
+        /* height: 20px; */
+        font-size: 14px;
+        font-family: "Newsreader", serif;
+
+        &-center{
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+    }
+}
+    .aboutus .site-footer2{
+        .container{
+            max-width: 1080px;
+            padding-right: 40px;
+            padding-left: 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+    }
+    .aboutus .site-footer{
+        .container{
+            max-width: 1080px;
+            padding-right: 40px;
+            padding-left: 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr ;
+        }
+
+        .logo{
+            width: 90px;
+        }
+
+        .half.right{
+            display: flex;
+            justify-content: right;
+            gap: 18px;
+            .column{
+                margin-bottom: 0;
+                gap: 18px;
+            }
+
+            .line{
+                height: 100%;
+                width: 1px;
+                margin: 0;
+            }
+        }
+    }
+}
+

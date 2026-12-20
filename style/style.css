@@ -3351,4 +3351,132 @@ h3 {
   margin: 0 auto;
 }
 
+.aboutus .site-footer {
+  background-color: #e9e4e0;
+}
+.aboutus .site-footer img {
+  width: 100%;
+}
+.aboutus .site-footer .column {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 30px;
+  gap: 8px;
+}
+.aboutus .site-footer .column h5 {
+  color: #46484c;
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+.aboutus .site-footer .column a {
+  font-family: "Newsreader", serif;
+  color: black;
+  text-decoration: none;
+  color: #46484c;
+  font-weight: 300;
+  font-size: 14px;
+}
+.aboutus .site-footer .line {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(70, 72, 76, 0.168627451);
+  margin-bottom: 25px;
+}
+
+.site-footer3 {
+  background-color: #e9e4e0;
+}
+.site-footer3 .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 21px;
+}
+.site-footer3 svg {
+  height: 24px;
+  width: 24px;
+  fill: #898886;
+}
+.site-footer3 svg path {
+  fill: #898886;
+}
+.site-footer3 .third {
+  color: #898886;
+  /* height: 20px; */
+  font-size: 14px;
+  font-family: "Newsreader", serif;
+}
+.site-footer3 .third-center {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+@media (min-width: 800px) {
+  .site-footer3 {
+    background-color: #e9e4e0;
+  }
+  .site-footer3 .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+  .site-footer3 svg {
+    height: 24px;
+    width: 24px;
+    fill: #898886;
+  }
+  .site-footer3 svg path {
+    fill: #898886;
+  }
+  .site-footer3 .third {
+    color: #898886;
+    /* height: 20px; */
+    font-size: 14px;
+    font-family: "Newsreader", serif;
+  }
+  .site-footer3 .third-center {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  .aboutus .site-footer2 .container {
+    max-width: 1080px;
+    padding-right: 40px;
+    padding-left: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .aboutus .site-footer .container {
+    max-width: 1080px;
+    padding-right: 40px;
+    padding-left: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .aboutus .site-footer .logo {
+    width: 90px;
+  }
+  .aboutus .site-footer .half.right {
+    display: flex;
+    justify-content: right;
+    gap: 18px;
+  }
+  .aboutus .site-footer .half.right .column {
+    margin-bottom: 0;
+    gap: 18px;
+  }
+  .aboutus .site-footer .half.right .line {
+    height: 100%;
+    width: 1px;
+    margin: 0;
+  }
+}
+
 /*# sourceMappingURL=style.css.map */
